@@ -1,0 +1,1498 @@
+{
+ "一": {
+  "pinyin": "yī",
+  "meaning": "one; single; a (article)"
+ },
+ "一下": {
+  "pinyin": "yíxià",
+  "meaning": "a moment; (does something briefly)"
+ },
+ "一些": {
+  "pinyin": "yìxiē",
+  "meaning": "some"
+ },
+ "一会儿": {
+  "pinyin": "yíhuìr",
+  "meaning": "a little while"
+ },
+ "一定": {
+  "pinyin": "yídìng",
+  "meaning": "definitely"
+ },
+ "一样": {
+  "pinyin": "yíyàng",
+  "meaning": "the same"
+ },
+ "一点儿": {
+  "pinyin": "yìdiǎnr",
+  "meaning": "a little"
+ },
+ "一百": {
+  "pinyin": "yìbǎi",
+  "meaning": "one hundred"
+ },
+ "一直": {
+  "pinyin": "yìzhí",
+  "meaning": "all the time; continuously"
+ },
+ "一眼": {
+  "pinyin": "yìyǎn",
+  "meaning": "a glance"
+ },
+ "三": {
+  "pinyin": "sān",
+  "meaning": "three; 3"
+ },
+ "上": {
+  "pinyin": "shàng",
+  "meaning": "on; up; last"
+ },
+ "上台": {
+  "pinyin": "shàngtái",
+  "meaning": "to go on stage"
+ },
+ "上次": {
+  "pinyin": "shàngcì",
+  "meaning": "last time"
+ },
+ "上面": {
+  "pinyin": "shàngmiàn",
+  "meaning": "on top of; above-mentioned; also pr. [shàng mian]"
+ },
+ "下": {
+  "pinyin": "xià",
+  "meaning": "down; under; to fall (rain, snow)"
+ },
+ "下雨": {
+  "pinyin": "xiàyǔ",
+  "meaning": "to rain"
+ },
+ "下面": {
+  "pinyin": "xiàmiàn",
+  "meaning": "below; under; next"
+ },
+ "不": {
+  "pinyin": "bù",
+  "meaning": "not"
+ },
+ "东西": {
+  "pinyin": "dōngxi",
+  "meaning": "thing"
+ },
+ "两": {
+  "pinyin": "liǎng",
+  "meaning": "two (of something)"
+ },
+ "个": {
+  "pinyin": "gè",
+  "meaning": "(general counting word)"
+ },
+ "中间": {
+  "pinyin": "zhōngjiān",
+  "meaning": "the middle; the inside; in the middle; within; between; among; during; in the meantime"
+ },
+ "为什么": {
+  "pinyin": "wèishénme",
+  "meaning": "why?; for what reason?"
+ },
+ "也": {
+  "pinyin": "yě",
+  "meaning": "also"
+ },
+ "书": {
+  "pinyin": "shū",
+  "meaning": "book; letter; document"
+ },
+ "乱": {
+  "pinyin": "luàn",
+  "meaning": "in confusion or disorder; in a confused state of mind; disorder"
+ },
+ "了": {
+  "pinyin": "le",
+  "meaning": "(completed action or change)"
+ },
+ "事情": {
+  "pinyin": "shìqing",
+  "meaning": "affair; matter; thing; business"
+ },
+ "二": {
+  "pinyin": "èr",
+  "meaning": "two; 2; (Beijing dialect) stupid"
+ },
+ "二十": {
+  "pinyin": "èrshí",
+  "meaning": "twenty"
+ },
+ "交给": {
+  "pinyin": "jiāogěi",
+  "meaning": "to give; to deliver; to hand over"
+ },
+ "亮": {
+  "pinyin": "liàng",
+  "meaning": "bright; clear; resonant"
+ },
+ "人": {
+  "pinyin": "rén",
+  "meaning": "person; people"
+ },
+ "什么": {
+  "pinyin": "shénme",
+  "meaning": "what?; something; anything"
+ },
+ "今天": {
+  "pinyin": "jīntiān",
+  "meaning": "today; at the present; now"
+ },
+ "从": {
+  "pinyin": "cóng",
+  "meaning": "from"
+ },
+ "从来": {
+  "pinyin": "cónglái",
+  "meaning": "(with 不 or 没) never"
+ },
+ "他": {
+  "pinyin": "tā",
+  "meaning": "he; him"
+ },
+ "他们": {
+  "pinyin": "tāmen",
+  "meaning": "they"
+ },
+ "以前": {
+  "pinyin": "yǐqián",
+  "meaning": "before; formerly; previous"
+ },
+ "会": {
+  "pinyin": "huì",
+  "meaning": "can; will"
+ },
+ "伞": {
+  "pinyin": "sǎn",
+  "meaning": "umbrella; parasol"
+ },
+ "但是": {
+  "pinyin": "dànshì",
+  "meaning": "but; however"
+ },
+ "住": {
+  "pinyin": "zhù",
+  "meaning": "to live; to stay"
+ },
+ "你": {
+  "pinyin": "nǐ",
+  "meaning": "you (informal, as opposed to courteous 您)"
+ },
+ "你好": {
+  "pinyin": "nǐhǎo",
+  "meaning": "hello"
+ },
+ "信": {
+  "pinyin": "xìn",
+  "meaning": "letter; mail; to trust"
+ },
+ "倒": {
+  "pinyin": "dǎo",
+  "meaning": "to fall over"
+ },
+ "假装": {
+  "pinyin": "jiǎzhuāng",
+  "meaning": "to feign; to pretend"
+ },
+ "做": {
+  "pinyin": "zuò",
+  "meaning": "to make; to produce; to write; to compose; to do; to engage in; to hold (a party etc)"
+ },
+ "做好": {
+  "pinyin": "zuòhǎo",
+  "meaning": "to finish making"
+ },
+ "像": {
+  "pinyin": "xiàng",
+  "meaning": "to be like; to look like"
+ },
+ "先生": {
+  "pinyin": "xiānsheng",
+  "meaning": "Mr; sir"
+ },
+ "光": {
+  "pinyin": "guāng",
+  "meaning": "light; ray; bright; shiny; only; merely"
+ },
+ "关": {
+  "pinyin": "guān",
+  "meaning": "to close"
+ },
+ "再": {
+  "pinyin": "zài",
+  "meaning": "again; (不再) no longer"
+ },
+ "写": {
+  "pinyin": "xiě",
+  "meaning": "to write"
+ },
+ "冬天": {
+  "pinyin": "dōngtiān",
+  "meaning": "winter"
+ },
+ "冷": {
+  "pinyin": "lěng",
+  "meaning": "cold"
+ },
+ "出": {
+  "pinyin": "chū",
+  "meaning": "to go out; to come out; to occur"
+ },
+ "出来": {
+  "pinyin": "chūlái",
+  "meaning": "to come out; to appear; to arise"
+ },
+ "分钟": {
+  "pinyin": "fēnzhōng",
+  "meaning": "minute"
+ },
+ "别": {
+  "pinyin": "bié",
+  "meaning": "don't"
+ },
+ "到": {
+  "pinyin": "dào",
+  "meaning": "to arrive; to; until"
+ },
+ "到处": {
+  "pinyin": "dàochù",
+  "meaning": "everywhere"
+ },
+ "到底": {
+  "pinyin": "dàodǐ",
+  "meaning": "finally; in the end; when all is said and done"
+ },
+ "前面": {
+  "pinyin": "qiánmiàn",
+  "meaning": "ahead; in front; preceding"
+ },
+ "剪": {
+  "pinyin": "jiǎn",
+  "meaning": "to cut (with scissors)"
+ },
+ "十": {
+  "pinyin": "shí",
+  "meaning": "ten; 10"
+ },
+ "十一": {
+  "pinyin": "shíyī",
+  "meaning": "eleven"
+ },
+ "十二": {
+  "pinyin": "shí'èr",
+  "meaning": "twelve"
+ },
+ "去": {
+  "pinyin": "qù",
+  "meaning": "to go; to go to (a place); (of a time etc) last"
+ },
+ "又": {
+  "pinyin": "yòu",
+  "meaning": "(once) again; also; both... and..."
+ },
+ "发生": {
+  "pinyin": "fāshēng",
+  "meaning": "to happen; to occur; to take place; to break out"
+ },
+ "叔叔": {
+  "pinyin": "shūshu",
+  "meaning": "uncle"
+ },
+ "变": {
+  "pinyin": "biàn",
+  "meaning": "to change; to become"
+ },
+ "变成": {
+  "pinyin": "biànchéng",
+  "meaning": "to change into; to turn into; to become"
+ },
+ "口袋": {
+  "pinyin": "kǒudài",
+  "meaning": "pocket; bag; sack"
+ },
+ "只": {
+  "pinyin": "zhǐ",
+  "meaning": "only; (zhī) counting word for animals"
+ },
+ "叫": {
+  "pinyin": "jiào",
+  "meaning": "to be called"
+ },
+ "可怕": {
+  "pinyin": "kěpà",
+  "meaning": "awful; dreadful; fearful"
+ },
+ "可怜": {
+  "pinyin": "kělián",
+  "meaning": "pitiful; pathetic; to have pity on"
+ },
+ "可是": {
+  "pinyin": "kěshì",
+  "meaning": "but"
+ },
+ "可能": {
+  "pinyin": "kěnéng",
+  "meaning": "maybe; possible"
+ },
+ "吃": {
+  "pinyin": "chī",
+  "meaning": "to eat; to consume; to eat at (a cafeteria etc); to eradicate; to destroy"
+ },
+ "后面": {
+  "pinyin": "hòumiàn",
+  "meaning": "behind"
+ },
+ "吓坏": {
+  "pinyin": "xiàhuài",
+  "meaning": "to scare badly"
+ },
+ "吗": {
+  "pinyin": "ma",
+  "meaning": "(makes a yes/no question)"
+ },
+ "吧": {
+  "pinyin": "ba",
+  "meaning": "(suggestion or guess)"
+ },
+ "听到": {
+  "pinyin": "tīngdào",
+  "meaning": "to hear"
+ },
+ "听见": {
+  "pinyin": "tīngjiàn",
+  "meaning": "to hear"
+ },
+ "告诉": {
+  "pinyin": "gàosu",
+  "meaning": "to tell"
+ },
+ "呢": {
+  "pinyin": "ne",
+  "meaning": "(question: and what about...?)"
+ },
+ "味道": {
+  "pinyin": "wèidao",
+  "meaning": "flavor; taste; (fig.) feeling (of ...); sense (of ...); hint (of ...); (fig.) interest; delight"
+ },
+ "命令": {
+  "pinyin": "mìnglìng",
+  "meaning": "order; command"
+ },
+ "和": {
+  "pinyin": "hé",
+  "meaning": "and; with"
+ },
+ "咚": {
+  "pinyin": "dōng",
+  "meaning": "boom!"
+ },
+ "咬": {
+  "pinyin": "yǎo",
+  "meaning": "to bite; to nip"
+ },
+ "哥哥": {
+  "pinyin": "gēge",
+  "meaning": "older brother"
+ },
+ "哭": {
+  "pinyin": "kū",
+  "meaning": "to cry; to weep"
+ },
+ "唱": {
+  "pinyin": "chàng",
+  "meaning": "to sing; to call loudly; to chant"
+ },
+ "唱歌": {
+  "pinyin": "chànggē",
+  "meaning": "to sing a song"
+ },
+ "啊": {
+  "pinyin": "a",
+  "meaning": "ah; oh"
+ },
+ "喜欢": {
+  "pinyin": "xǐhuan",
+  "meaning": "to like; to be fond of"
+ },
+ "喝": {
+  "pinyin": "hē",
+  "meaning": "to drink"
+ },
+ "嘴里": {
+  "pinyin": "zuǐlǐ",
+  "meaning": "in the mouth"
+ },
+ "四": {
+  "pinyin": "sì",
+  "meaning": "four; 4"
+ },
+ "回家": {
+  "pinyin": "huíjiā",
+  "meaning": "to return home"
+ },
+ "回来": {
+  "pinyin": "huílai",
+  "meaning": "to return; to come back"
+ },
+ "回答": {
+  "pinyin": "huídá",
+  "meaning": "to reply; to answer; reply; answer"
+ },
+ "因为": {
+  "pinyin": "yīnwèi",
+  "meaning": "because"
+ },
+ "土": {
+  "pinyin": "tǔ",
+  "meaning": "earth; dust; clay"
+ },
+ "圣诞节": {
+  "pinyin": "Shèngdànjié",
+  "meaning": "Christmas"
+ },
+ "在": {
+  "pinyin": "zài",
+  "meaning": "at; in; (action in progress)"
+ },
+ "在一起": {
+  "pinyin": "zài yìqǐ",
+  "meaning": "to be together"
+ },
+ "地": {
+  "pinyin": "de",
+  "meaning": "(turns a description into -ly)"
+ },
+ "地上": {
+  "pinyin": "dìshang",
+  "meaning": "on the ground; on the floor"
+ },
+ "地方": {
+  "pinyin": "dìfāng",
+  "meaning": "region; regional (away from the central administration); local"
+ },
+ "地板": {
+  "pinyin": "dìbǎn",
+  "meaning": "floor"
+ },
+ "坏": {
+  "pinyin": "huài",
+  "meaning": "bad; spoiled; broken"
+ },
+ "坏人": {
+  "pinyin": "huàirén",
+  "meaning": "bad person; villain"
+ },
+ "坐": {
+  "pinyin": "zuò",
+  "meaning": "to sit"
+ },
+ "声音": {
+  "pinyin": "shēngyīn",
+  "meaning": "sound; voice"
+ },
+ "夏天": {
+  "pinyin": "xiàtiān",
+  "meaning": "summer"
+ },
+ "外面": {
+  "pinyin": "wàimiàn",
+  "meaning": "outside (also pr. [wài mian] for this sense); surface; exterior"
+ },
+ "多少": {
+  "pinyin": "duōshao",
+  "meaning": "how much; how many"
+ },
+ "够": {
+  "pinyin": "gòu",
+  "meaning": "enough"
+ },
+ "大": {
+  "pinyin": "dà",
+  "meaning": "big"
+ },
+ "大喊": {
+  "pinyin": "dàhǎn",
+  "meaning": "to shout"
+ },
+ "大声": {
+  "pinyin": "dàshēng",
+  "meaning": "loud voice; in a loud voice; loudly"
+ },
+ "大家": {
+  "pinyin": "dàjiā",
+  "meaning": "everyone"
+ },
+ "大雨": {
+  "pinyin": "dàyǔ",
+  "meaning": "heavy rain"
+ },
+ "天": {
+  "pinyin": "tiān",
+  "meaning": "day; sky; heaven"
+ },
+ "天气": {
+  "pinyin": "tiānqì",
+  "meaning": "weather"
+ },
+ "太": {
+  "pinyin": "tài",
+  "meaning": "too; so"
+ },
+ "头发": {
+  "pinyin": "tóufa",
+  "meaning": "hair (on the head)"
+ },
+ "奇怪": {
+  "pinyin": "qíguài",
+  "meaning": "strange"
+ },
+ "女巫": {
+  "pinyin": "nǚwū",
+  "meaning": "witch"
+ },
+ "她": {
+  "pinyin": "tā",
+  "meaning": "she"
+ },
+ "好": {
+  "pinyin": "hǎo",
+  "meaning": "good"
+ },
+ "如果": {
+  "pinyin": "rúguǒ",
+  "meaning": "if; in case; in the event that"
+ },
+ "妈妈": {
+  "pinyin": "māma",
+  "meaning": "mama; mommy; mother"
+ },
+ "孩子": {
+  "pinyin": "háizi",
+  "meaning": "child"
+ },
+ "它": {
+  "pinyin": "tā",
+  "meaning": "it"
+ },
+ "安静": {
+  "pinyin": "ānjìng",
+  "meaning": "quiet; peaceful; calm"
+ },
+ "完": {
+  "pinyin": "wán",
+  "meaning": "to finish; to be over; whole"
+ },
+ "宝石": {
+  "pinyin": "bǎoshí",
+  "meaning": "precious stone; gem"
+ },
+ "害怕": {
+  "pinyin": "hàipà",
+  "meaning": "to be afraid; to be scared"
+ },
+ "害羞": {
+  "pinyin": "hàixiū",
+  "meaning": "shy; embarrassed; bashful"
+ },
+ "家": {
+  "pinyin": "jiā",
+  "meaning": "home; family"
+ },
+ "家里": {
+  "pinyin": "jiālǐ",
+  "meaning": "home"
+ },
+ "对": {
+  "pinyin": "duì",
+  "meaning": "right; correct"
+ },
+ "对不起": {
+  "pinyin": "duìbuqǐ",
+  "meaning": "sorry"
+ },
+ "封": {
+  "pinyin": "fēng",
+  "meaning": "(counting word for letters)"
+ },
+ "小": {
+  "pinyin": "xiǎo",
+  "meaning": "small; tiny; few"
+ },
+ "小声": {
+  "pinyin": "xiǎoshēng",
+  "meaning": "in a low voice; (speak) in whispers"
+ },
+ "就": {
+  "pinyin": "jiù",
+  "meaning": "then; just; right away"
+ },
+ "尾巴": {
+  "pinyin": "wěiba",
+  "meaning": "tail"
+ },
+ "屋子": {
+  "pinyin": "wūzi",
+  "meaning": "room; small house"
+ },
+ "山洞": {
+  "pinyin": "shāndòng",
+  "meaning": "cave"
+ },
+ "岁": {
+  "pinyin": "suì",
+  "meaning": "years old"
+ },
+ "工作": {
+  "pinyin": "gōngzuò",
+  "meaning": "to work; (of a machine) to operate; job"
+ },
+ "带来": {
+  "pinyin": "dàilái",
+  "meaning": "to bring; (fig.) to bring about; to produce"
+ },
+ "常常": {
+  "pinyin": "chángcháng",
+  "meaning": "frequently; often"
+ },
+ "帽子": {
+  "pinyin": "màozi",
+  "meaning": "hat; cap; (fig.) label"
+ },
+ "干净": {
+  "pinyin": "gānjìng",
+  "meaning": "clean; neat"
+ },
+ "平时": {
+  "pinyin": "píngshí",
+  "meaning": "ordinarily; in normal times; in peacetime"
+ },
+ "床": {
+  "pinyin": "chuáng",
+  "meaning": "bed"
+ },
+ "开始": {
+  "pinyin": "kāishǐ",
+  "meaning": "to begin; beginning; to start"
+ },
+ "开心": {
+  "pinyin": "kāixīn",
+  "meaning": "to feel happy; to rejoice; to have a great time"
+ },
+ "开车": {
+  "pinyin": "kāichē",
+  "meaning": "to drive a car"
+ },
+ "当然": {
+  "pinyin": "dāngrán",
+  "meaning": "only natural; as it should be; certainly"
+ },
+ "往": {
+  "pinyin": "wǎng",
+  "meaning": "to go (in a direction); to; towards"
+ },
+ "很": {
+  "pinyin": "hěn",
+  "meaning": "very"
+ },
+ "很多": {
+  "pinyin": "hěnduō",
+  "meaning": "many; a lot"
+ },
+ "得": {
+  "pinyin": "de",
+  "meaning": "(links a verb to how it is done)"
+ },
+ "微笑": {
+  "pinyin": "wēixiào",
+  "meaning": "smile; to smile"
+ },
+ "忙": {
+  "pinyin": "máng",
+  "meaning": "busy; hurriedly; to hurry"
+ },
+ "快": {
+  "pinyin": "kuài",
+  "meaning": "fast; hurry"
+ },
+ "快乐": {
+  "pinyin": "kuàilè",
+  "meaning": "happy; joyful"
+ },
+ "怎么": {
+  "pinyin": "zěnme",
+  "meaning": "how; how come"
+ },
+ "怎么办": {
+  "pinyin": "zěnmebàn",
+  "meaning": "what's to be done"
+ },
+ "怎么样": {
+  "pinyin": "zěnmeyàng",
+  "meaning": "how?; how about?; how was it?"
+ },
+ "总是": {
+  "pinyin": "zǒngshì",
+  "meaning": "always"
+ },
+ "想": {
+  "pinyin": "xiǎng",
+  "meaning": "to think; to want"
+ },
+ "想到": {
+  "pinyin": "xiǎngdào",
+  "meaning": "to think of; to call to mind; to anticipate"
+ },
+ "慢": {
+  "pinyin": "màn",
+  "meaning": "slow"
+ },
+ "我": {
+  "pinyin": "wǒ",
+  "meaning": "I; me; my"
+ },
+ "我们": {
+  "pinyin": "wǒmen",
+  "meaning": "we; us; ourselves"
+ },
+ "戴": {
+  "pinyin": "dài",
+  "meaning": "to wear (hat, glasses)"
+ },
+ "所以": {
+  "pinyin": "suǒyǐ",
+  "meaning": "therefore; as a result; so"
+ },
+ "手": {
+  "pinyin": "shǒu",
+  "meaning": "hand; (formal) to hold; person engaged in certain types of work"
+ },
+ "手表": {
+  "pinyin": "shǒubiǎo",
+  "meaning": "wristwatch"
+ },
+ "才": {
+  "pinyin": "cái",
+  "meaning": "only; not until"
+ },
+ "打开": {
+  "pinyin": "dǎkāi",
+  "meaning": "to open; to show (a ticket); to turn on"
+ },
+ "打扮": {
+  "pinyin": "dǎban",
+  "meaning": "to decorate; to dress; to make up"
+ },
+ "把": {
+  "pinyin": "bǎ",
+  "meaning": "(moves the object before the verb); counting word for chairs, umbrellas"
+ },
+ "抖": {
+  "pinyin": "dǒu",
+  "meaning": "to shake; to tremble"
+ },
+ "抢": {
+  "pinyin": "qiǎng",
+  "meaning": "to snatch"
+ },
+ "担心": {
+  "pinyin": "dānxīn",
+  "meaning": "anxious; worried; uneasy"
+ },
+ "拿": {
+  "pinyin": "ná",
+  "meaning": "to take; to hold"
+ },
+ "捉迷藏": {
+  "pinyin": "zhuōmícáng",
+  "meaning": "to play hide-and-seek"
+ },
+ "掉": {
+  "pinyin": "diào",
+  "meaning": "to fall; to drop; to lag behind"
+ },
+ "撒谎": {
+  "pinyin": "sāhuǎng",
+  "meaning": "to tell lies"
+ },
+ "放开": {
+  "pinyin": "fàngkāi",
+  "meaning": "to let go"
+ },
+ "数": {
+  "pinyin": "shǔ",
+  "meaning": "to count"
+ },
+ "数数": {
+  "pinyin": "shǔshù",
+  "meaning": "to count (numbers)"
+ },
+ "敲门": {
+  "pinyin": "qiāomén",
+  "meaning": "to knock on a door"
+ },
+ "整齐": {
+  "pinyin": "zhěngqí",
+  "meaning": "orderly; neat; even"
+ },
+ "无聊": {
+  "pinyin": "wúliáo",
+  "meaning": "bored; boring; senseless"
+ },
+ "旧": {
+  "pinyin": "jiù",
+  "meaning": "old; opposite: new 新; former"
+ },
+ "早上": {
+  "pinyin": "zǎoshang",
+  "meaning": "early morning"
+ },
+ "时候": {
+  "pinyin": "shíhou",
+  "meaning": "time; length of time; moment"
+ },
+ "时间": {
+  "pinyin": "shíjiān",
+  "meaning": "time"
+ },
+ "明天": {
+  "pinyin": "míngtiān",
+  "meaning": "tomorrow"
+ },
+ "明白": {
+  "pinyin": "míngbai",
+  "meaning": "clear; obvious; unequivocal"
+ },
+ "星期二": {
+  "pinyin": "xīngqī'èr",
+  "meaning": "Tuesday"
+ },
+ "星期天": {
+  "pinyin": "Xīngqītiān",
+  "meaning": "Sunday"
+ },
+ "是": {
+  "pinyin": "shì",
+  "meaning": "to be"
+ },
+ "晚上": {
+  "pinyin": "wǎnshang",
+  "meaning": "evening; night; in the evening"
+ },
+ "普通": {
+  "pinyin": "pǔtōng",
+  "meaning": "common; ordinary; general"
+ },
+ "暖和": {
+  "pinyin": "nuǎnhuo",
+  "meaning": "warm; nice and warm"
+ },
+ "最": {
+  "pinyin": "zuì",
+  "meaning": "most"
+ },
+ "最后": {
+  "pinyin": "zuìhòu",
+  "meaning": "final; last; finally"
+ },
+ "有": {
+  "pinyin": "yǒu",
+  "meaning": "to have; there is"
+ },
+ "有人": {
+  "pinyin": "yǒurén",
+  "meaning": "someone; people; anyone"
+ },
+ "有时候": {
+  "pinyin": "yǒushíhou",
+  "meaning": "sometimes"
+ },
+ "有的": {
+  "pinyin": "yǒude",
+  "meaning": "some"
+ },
+ "朋友": {
+  "pinyin": "péngyou",
+  "meaning": "friend"
+ },
+ "朵": {
+  "pinyin": "duǒ",
+  "meaning": "(counting word for flowers)"
+ },
+ "条": {
+  "pinyin": "tiáo",
+  "meaning": "(counting word for long things: skirts, roads, tails)"
+ },
+ "来": {
+  "pinyin": "lái",
+  "meaning": "to come"
+ },
+ "极了": {
+  "pinyin": "jíle",
+  "meaning": "extremely; exceedingly"
+ },
+ "树": {
+  "pinyin": "shù",
+  "meaning": "tree; to cultivate; to set up"
+ },
+ "样子": {
+  "pinyin": "yàngzi",
+  "meaning": "appearance; manner; pattern"
+ },
+ "森林": {
+  "pinyin": "sēnlín",
+  "meaning": "forest"
+ },
+ "椅子": {
+  "pinyin": "yǐzi",
+  "meaning": "chair"
+ },
+ "楼梯": {
+  "pinyin": "lóutī",
+  "meaning": "stair; staircase"
+ },
+ "次": {
+  "pinyin": "cì",
+  "meaning": "time (occasion)"
+ },
+ "欢迎": {
+  "pinyin": "huānyíng",
+  "meaning": "to welcome; welcome"
+ },
+ "歌": {
+  "pinyin": "gē",
+  "meaning": "song; to sing"
+ },
+ "步": {
+  "pinyin": "bù",
+  "meaning": "step"
+ },
+ "每个": {
+  "pinyin": "měige",
+  "meaning": "every"
+ },
+ "每天": {
+  "pinyin": "měitiān",
+  "meaning": "every day"
+ },
+ "没": {
+  "pinyin": "méi",
+  "meaning": "(negative prefix for verbs) have not; not"
+ },
+ "没事": {
+  "pinyin": "méishì",
+  "meaning": "it's nothing; fine"
+ },
+ "没有": {
+  "pinyin": "méiyǒu",
+  "meaning": "haven't; hasn't; doesn't exist"
+ },
+ "没问题": {
+  "pinyin": "méi wèntí",
+  "meaning": "no problem"
+ },
+ "海": {
+  "pinyin": "hǎi",
+  "meaning": "sea"
+ },
+ "消失": {
+  "pinyin": "xiāoshī",
+  "meaning": "to disappear; to fade away"
+ },
+ "温柔": {
+  "pinyin": "wēnróu",
+  "meaning": "gentle and soft; tender; sweet (commonly used to describe a girl or woman)"
+ },
+ "漂亮": {
+  "pinyin": "piàoliang",
+  "meaning": "beautiful"
+ },
+ "火": {
+  "pinyin": "huǒ",
+  "meaning": "fire"
+ },
+ "灯": {
+  "pinyin": "dēng",
+  "meaning": "lamp; light; lantern"
+ },
+ "点": {
+  "pinyin": "diǎn",
+  "meaning": "a bit; dot"
+ },
+ "然后": {
+  "pinyin": "ránhòu",
+  "meaning": "then; after that; afterwards"
+ },
+ "爸爸": {
+  "pinyin": "bàba",
+  "meaning": "dad"
+ },
+ "猫头鹰": {
+  "pinyin": "māotóuyīng",
+  "meaning": "owl"
+ },
+ "玩": {
+  "pinyin": "wán",
+  "meaning": "to play; to have fun; to trifle with"
+ },
+ "玩具": {
+  "pinyin": "wánjù",
+  "meaning": "plaything; toy"
+ },
+ "现在": {
+  "pinyin": "xiànzài",
+  "meaning": "now"
+ },
+ "生日": {
+  "pinyin": "shēngrì",
+  "meaning": "birthday"
+ },
+ "生气": {
+  "pinyin": "shēngqì",
+  "meaning": "to get angry; to take offense; angry"
+ },
+ "生病": {
+  "pinyin": "shēngbìng",
+  "meaning": "to fall ill"
+ },
+ "的": {
+  "pinyin": "de",
+  "meaning": "('s; links a description to a noun)"
+ },
+ "看": {
+  "pinyin": "kàn",
+  "meaning": "to look; to see"
+ },
+ "看见": {
+  "pinyin": "kànjiàn",
+  "meaning": "to see; to catch sight of"
+ },
+ "真": {
+  "pinyin": "zhēn",
+  "meaning": "really"
+ },
+ "真正": {
+  "pinyin": "zhēnzhèng",
+  "meaning": "genuine; real; true; really; indeed"
+ },
+ "真的": {
+  "pinyin": "zhēnde",
+  "meaning": "really, truly, indeed"
+ },
+ "眼睛": {
+  "pinyin": "yǎnjing",
+  "meaning": "eye"
+ },
+ "着": {
+  "pinyin": "zhe",
+  "meaning": "(ongoing state); 睡不着 zháo: can't fall asleep"
+ },
+ "睡": {
+  "pinyin": "shuì",
+  "meaning": "to sleep; to lie down"
+ },
+ "知道": {
+  "pinyin": "zhīdào",
+  "meaning": "to know; to become aware of; also pr. [zhī dao]"
+ },
+ "碰": {
+  "pinyin": "pèng",
+  "meaning": "to touch; to bump"
+ },
+ "种": {
+  "pinyin": "zhǒng",
+  "meaning": "kind; type"
+ },
+ "空": {
+  "pinyin": "kōng",
+  "meaning": "empty"
+ },
+ "穿": {
+  "pinyin": "chuān",
+  "meaning": "to wear; to put on; to dress"
+ },
+ "突然": {
+  "pinyin": "tūrán",
+  "meaning": "sudden; abrupt; unexpected"
+ },
+ "站": {
+  "pinyin": "zhàn",
+  "meaning": "to stand"
+ },
+ "笑": {
+  "pinyin": "xiào",
+  "meaning": "to smile; to laugh"
+ },
+ "笑话": {
+  "pinyin": "xiàohua",
+  "meaning": "joke; jest; to laugh at; to mock"
+ },
+ "第三天": {
+  "pinyin": "dìsāntiān",
+  "meaning": "the third day"
+ },
+ "第二天": {
+  "pinyin": "dì'èrtiān",
+  "meaning": "the next day"
+ },
+ "紧张": {
+  "pinyin": "jǐnzhāng",
+  "meaning": "nervous; keyed up; intense"
+ },
+ "红": {
+  "pinyin": "hóng",
+  "meaning": "red"
+ },
+ "线": {
+  "pinyin": "xiàn",
+  "meaning": "thread; line"
+ },
+ "终于": {
+  "pinyin": "zhōngyú",
+  "meaning": "at last; in the end; finally"
+ },
+ "给": {
+  "pinyin": "gěi",
+  "meaning": "to give; for"
+ },
+ "绿": {
+  "pinyin": "lǜ",
+  "meaning": "green"
+ },
+ "缝": {
+  "pinyin": "féng",
+  "meaning": "to sew; to stitch"
+ },
+ "羊": {
+  "pinyin": "yáng",
+  "meaning": "sheep; goat"
+ },
+ "聊": {
+  "pinyin": "liáo",
+  "meaning": "to chat"
+ },
+ "聚会": {
+  "pinyin": "jùhuì",
+  "meaning": "party; gathering; to meet"
+ },
+ "胡子": {
+  "pinyin": "húzi",
+  "meaning": "beard; mustache or whiskers; facial hair"
+ },
+ "能": {
+  "pinyin": "néng",
+  "meaning": "can"
+ },
+ "脚": {
+  "pinyin": "jiǎo",
+  "meaning": "foot"
+ },
+ "脚步声": {
+  "pinyin": "jiǎobùshēng",
+  "meaning": "sound of footsteps"
+ },
+ "脱下": {
+  "pinyin": "tuōxià",
+  "meaning": "to take off"
+ },
+ "脸": {
+  "pinyin": "liǎn",
+  "meaning": "face"
+ },
+ "脸色": {
+  "pinyin": "liǎnsè",
+  "meaning": "look on one's face"
+ },
+ "自己": {
+  "pinyin": "zìjǐ",
+  "meaning": "oneself; one's own"
+ },
+ "色": {
+  "pinyin": "sè",
+  "meaning": "colour"
+ },
+ "节": {
+  "pinyin": "jié",
+  "meaning": "festival"
+ },
+ "花": {
+  "pinyin": "huā",
+  "meaning": "flower; blossom; fancy pattern"
+ },
+ "苹果": {
+  "pinyin": "píngguǒ",
+  "meaning": "apple"
+ },
+ "茶": {
+  "pinyin": "chá",
+  "meaning": "tea; tea plant"
+ },
+ "茶杯": {
+  "pinyin": "chábēi",
+  "meaning": "teacup"
+ },
+ "蓝": {
+  "pinyin": "lán",
+  "meaning": "blue; indigo plant"
+ },
+ "蛋糕": {
+  "pinyin": "dàngāo",
+  "meaning": "cake"
+ },
+ "衣服": {
+  "pinyin": "yīfu",
+  "meaning": "clothes"
+ },
+ "衣柜": {
+  "pinyin": "yīguì",
+  "meaning": "wardrobe"
+ },
+ "裙子": {
+  "pinyin": "qúnzi",
+  "meaning": "skirt"
+ },
+ "要": {
+  "pinyin": "yào",
+  "meaning": "to want; must; to be about to"
+ },
+ "见": {
+  "pinyin": "jiàn",
+  "meaning": "to see; to meet; to appear (to be sth)"
+ },
+ "觉得": {
+  "pinyin": "juéde",
+  "meaning": "to think that ...; to feel that ...; to feel (uncomfortable etc)"
+ },
+ "让": {
+  "pinyin": "ràng",
+  "meaning": "to let; to make (someone do)"
+ },
+ "话": {
+  "pinyin": "huà",
+  "meaning": "words; what is said"
+ },
+ "说": {
+  "pinyin": "shuō",
+  "meaning": "to say"
+ },
+ "说话": {
+  "pinyin": "shuōhuà",
+  "meaning": "to speak; to say; to talk"
+ },
+ "请": {
+  "pinyin": "qǐng",
+  "meaning": "to ask; to invite; please (do sth)"
+ },
+ "谁": {
+  "pinyin": "shéi",
+  "meaning": "who"
+ },
+ "走": {
+  "pinyin": "zǒu",
+  "meaning": "to walk; to leave"
+ },
+ "走路": {
+  "pinyin": "zǒulù",
+  "meaning": "to walk; to go on foot"
+ },
+ "起": {
+  "pinyin": "qǐ",
+  "meaning": "up; to rise"
+ },
+ "起来": {
+  "pinyin": "qǐlai",
+  "meaning": "to stand up; to get up; also pr. [qǐ lái]"
+ },
+ "跑": {
+  "pinyin": "pǎo",
+  "meaning": "to run"
+ },
+ "跟": {
+  "pinyin": "gēn",
+  "meaning": "with"
+ },
+ "路": {
+  "pinyin": "lù",
+  "meaning": "road; journey; route"
+ },
+ "路上": {
+  "pinyin": "lùshang",
+  "meaning": "on the way"
+ },
+ "路灯": {
+  "pinyin": "lùdēng",
+  "meaning": "street lamp; street light"
+ },
+ "跳舞": {
+  "pinyin": "tiàowǔ",
+  "meaning": "to dance"
+ },
+ "身上": {
+  "pinyin": "shēnshang",
+  "meaning": "on one's body"
+ },
+ "身边": {
+  "pinyin": "shēnbiān",
+  "meaning": "at one's side; on hand"
+ },
+ "车": {
+  "pinyin": "chē",
+  "meaning": "car; vehicle; machine"
+ },
+ "软": {
+  "pinyin": "ruǎn",
+  "meaning": "soft; flexible"
+ },
+ "过": {
+  "pinyin": "guo",
+  "meaning": "(has happened before)"
+ },
+ "还": {
+  "pinyin": "hái",
+  "meaning": "still; also"
+ },
+ "还是": {
+  "pinyin": "háishi",
+  "meaning": "or; still"
+ },
+ "还有": {
+  "pinyin": "háiyǒu",
+  "meaning": "furthermore; in addition; still"
+ },
+ "这": {
+  "pinyin": "zhè",
+  "meaning": "this"
+ },
+ "这个": {
+  "pinyin": "zhège",
+  "meaning": "this one"
+ },
+ "这么": {
+  "pinyin": "zhème",
+  "meaning": "so; this much"
+ },
+ "这样": {
+  "pinyin": "zhèyàng",
+  "meaning": "this kind of; so; this way"
+ },
+ "进": {
+  "pinyin": "jìn",
+  "meaning": "to go forward; to advance; to go in"
+ },
+ "进去": {
+  "pinyin": "jìnqù",
+  "meaning": "to go in"
+ },
+ "远": {
+  "pinyin": "yuǎn",
+  "meaning": "far; distant; remote"
+ },
+ "透明": {
+  "pinyin": "tòumíng",
+  "meaning": "transparent; (fig.) transparent; open to scrutiny"
+ },
+ "那": {
+  "pinyin": "nà",
+  "meaning": "that; in that case"
+ },
+ "那么": {
+  "pinyin": "nàme",
+  "meaning": "like that; in that way; or so"
+ },
+ "那天": {
+  "pinyin": "nàtiān",
+  "meaning": "that day"
+ },
+ "都": {
+  "pinyin": "dōu",
+  "meaning": "all"
+ },
+ "里": {
+  "pinyin": "lǐ",
+  "meaning": "in; inside"
+ },
+ "里面": {
+  "pinyin": "lǐmiàn",
+  "meaning": "inside; interior; also pr. [lǐ mian]"
+ },
+ "金": {
+  "pinyin": "jīn",
+  "meaning": "gold"
+ },
+ "错": {
+  "pinyin": "cuò",
+  "meaning": "mistake; wrong; bad"
+ },
+ "长": {
+  "pinyin": "cháng",
+  "meaning": "long"
+ },
+ "门": {
+  "pinyin": "mén",
+  "meaning": "gate; door; gateway"
+ },
+ "门口": {
+  "pinyin": "ménkǒu",
+  "meaning": "doorway; gate"
+ },
+ "问": {
+  "pinyin": "wèn",
+  "meaning": "to ask; to inquire"
+ },
+ "阿姨": {
+  "pinyin": "āyí",
+  "meaning": "maternal aunt; step-mother; childcare worker"
+ },
+ "难看": {
+  "pinyin": "nánkàn",
+  "meaning": "ugly"
+ },
+ "难过": {
+  "pinyin": "nánguò",
+  "meaning": "sad"
+ },
+ "雨": {
+  "pinyin": "yǔ",
+  "meaning": "rain"
+ },
+ "雨水": {
+  "pinyin": "yǔshuǐ",
+  "meaning": "rainwater; rainfall; rain"
+ },
+ "雪": {
+  "pinyin": "xuě",
+  "meaning": "snow"
+ },
+ "风": {
+  "pinyin": "fēng",
+  "meaning": "wind"
+ },
+ "飞": {
+  "pinyin": "fēi",
+  "meaning": "to fly"
+ },
+ "首": {
+  "pinyin": "shǒu",
+  "meaning": "(counting word for songs)"
+ },
+ "高": {
+  "pinyin": "gāo",
+  "meaning": "tall; high"
+ },
+ "魔法": {
+  "pinyin": "mófǎ",
+  "meaning": "magic"
+ },
+ "麻烦": {
+  "pinyin": "máfan",
+  "meaning": "trouble; inconvenience; inconvenient; troublesome; annoying; to bother sb; to put sb to trouble"
+ },
+ "黑": {
+  "pinyin": "hēi",
+  "meaning": "black; dark; sinister"
+ }
+}

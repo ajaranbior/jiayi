@@ -1,0 +1,9 @@
+node_modules
+dist
+.cache
+.DS_Store
+.env*
+# Personal study data: this repo is public
+learning_progress_export*.json
+skritter-export*.tsv
+known.json

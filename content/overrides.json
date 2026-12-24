@@ -1,0 +1,698 @@
+{
+ "一眼": [
+  "yìyǎn",
+  "a glance"
+ ],
+ "一样": [
+  "yíyàng",
+  "the same"
+ ],
+ "一定": [
+  "yídìng",
+  "definitely"
+ ],
+ "一些": [
+  "yìxiē",
+  "some"
+ ],
+ "一直": [
+  "yìzhí",
+  "all the time; continuously"
+ ],
+ "一点儿": [
+  "yìdiǎnr",
+  "a little"
+ ],
+ "一下": [
+  "yíxià",
+  "a moment; (does something briefly)"
+ ],
+ "一会儿": [
+  "yíhuìr",
+  "a little while"
+ ],
+ "一百": [
+  "yìbǎi",
+  "one hundred"
+ ],
+ "上": [
+  "shàng",
+  "on; up; last"
+ ],
+ "上次": [
+  "shàngcì",
+  "last time"
+ ],
+ "上台": [
+  "shàngtái",
+  "to go on stage"
+ ],
+ "下": [
+  "xià",
+  "down; under; to fall (rain, snow)"
+ ],
+ "不": [
+  "bù",
+  "not"
+ ],
+ "东西": [
+  "dōngxi",
+  "thing"
+ ],
+ "个": [
+  "gè",
+  "(general counting word)"
+ ],
+ "两": [
+  "liǎng",
+  "two (of something)"
+ ],
+ "了": [
+  "le",
+  "(completed action or change)"
+ ],
+ "也": [
+  "yě",
+  "also"
+ ],
+ "从": [
+  "cóng",
+  "from"
+ ],
+ "从来": [
+  "cónglái",
+  "(with 不 or 没) never"
+ ],
+ "他": [
+  "tā",
+  "he; him"
+ ],
+ "住": [
+  "zhù",
+  "to live; to stay"
+ ],
+ "会": [
+  "huì",
+  "can; will"
+ ],
+ "倒": [
+  "dǎo",
+  "to fall over"
+ ],
+ "像": [
+  "xiàng",
+  "to be like; to look like"
+ ],
+ "先生": [
+  "xiānsheng",
+  "Mr; sir"
+ ],
+ "关": [
+  "guān",
+  "to close"
+ ],
+ "再": [
+  "zài",
+  "again; (不再) no longer"
+ ],
+ "别": [
+  "bié",
+  "don't"
+ ],
+ "到": [
+  "dào",
+  "to arrive; to; until"
+ ],
+ "剪": [
+  "jiǎn",
+  "to cut (with scissors)"
+ ],
+ "只": [
+  "zhǐ",
+  "only; (zhī) counting word for animals"
+ ],
+ "变": [
+  "biàn",
+  "to change; to become"
+ ],
+ "叔叔": [
+  "shūshu",
+  "uncle"
+ ],
+ "叫": [
+  "jiào",
+  "to be called"
+ ],
+ "可是": [
+  "kěshì",
+  "but"
+ ],
+ "可能": [
+  "kěnéng",
+  "maybe; possible"
+ ],
+ "后面": [
+  "hòumiàn",
+  "behind"
+ ],
+ "吓坏": [
+  "xiàhuài",
+  "to scare badly"
+ ],
+ "吗": [
+  "ma",
+  "(makes a yes/no question)"
+ ],
+ "吧": [
+  "ba",
+  "(suggestion or guess)"
+ ],
+ "呢": [
+  "ne",
+  "(question: and what about...?)"
+ ],
+ "告诉": [
+  "gàosu",
+  "to tell"
+ ],
+ "和": [
+  "hé",
+  "and; with"
+ ],
+ "啊": [
+  "a",
+  "ah; oh"
+ ],
+ "喝": [
+  "hē",
+  "to drink"
+ ],
+ "因为": [
+  "yīnwèi",
+  "because"
+ ],
+ "圣诞节": [
+  "Shèngdànjié",
+  "Christmas"
+ ],
+ "在": [
+  "zài",
+  "at; in; (action in progress)"
+ ],
+ "地": [
+  "de",
+  "(turns a description into -ly)"
+ ],
+ "坐": [
+  "zuò",
+  "to sit"
+ ],
+ "声音": [
+  "shēngyīn",
+  "sound; voice"
+ ],
+ "多少": [
+  "duōshao",
+  "how much; how many"
+ ],
+ "够": [
+  "gòu",
+  "enough"
+ ],
+ "大": [
+  "dà",
+  "big"
+ ],
+ "大家": [
+  "dàjiā",
+  "everyone"
+ ],
+ "太": [
+  "tài",
+  "too; so"
+ ],
+ "奇怪": [
+  "qíguài",
+  "strange"
+ ],
+ "好": [
+  "hǎo",
+  "good"
+ ],
+ "家": [
+  "jiā",
+  "home; family"
+ ],
+ "对": [
+  "duì",
+  "right; correct"
+ ],
+ "对不起": [
+  "duìbuqǐ",
+  "sorry"
+ ],
+ "封": [
+  "fēng",
+  "(counting word for letters)"
+ ],
+ "就": [
+  "jiù",
+  "then; just; right away"
+ ],
+ "尾巴": [
+  "wěiba",
+  "tail"
+ ],
+ "岁": [
+  "suì",
+  "years old"
+ ],
+ "床": [
+  "chuáng",
+  "bed"
+ ],
+ "很": [
+  "hěn",
+  "very"
+ ],
+ "得": [
+  "de",
+  "(links a verb to how it is done)"
+ ],
+ "快": [
+  "kuài",
+  "fast; hurry"
+ ],
+ "怎么": [
+  "zěnme",
+  "how; how come"
+ ],
+ "想": [
+  "xiǎng",
+  "to think; to want"
+ ],
+ "戴": [
+  "dài",
+  "to wear (hat, glasses)"
+ ],
+ "才": [
+  "cái",
+  "only; not until"
+ ],
+ "把": [
+  "bǎ",
+  "(moves the object before the verb); counting word for chairs, umbrellas"
+ ],
+ "抖": [
+  "dǒu",
+  "to shake; to tremble"
+ ],
+ "抢": [
+  "qiǎng",
+  "to snatch"
+ ],
+ "拿": [
+  "ná",
+  "to take; to hold"
+ ],
+ "数": [
+  "shǔ",
+  "to count"
+ ],
+ "数数": [
+  "shǔshù",
+  "to count (numbers)"
+ ],
+ "早": [
+  "zǎo",
+  "early"
+ ],
+ "是": [
+  "shì",
+  "to be"
+ ],
+ "最": [
+  "zuì",
+  "most"
+ ],
+ "有": [
+  "yǒu",
+  "to have; there is"
+ ],
+ "有的": [
+  "yǒude",
+  "some"
+ ],
+ "朵": [
+  "duǒ",
+  "(counting word for flowers)"
+ ],
+ "条": [
+  "tiáo",
+  "(counting word for long things: skirts, roads, tails)"
+ ],
+ "来": [
+  "lái",
+  "to come"
+ ],
+ "次": [
+  "cì",
+  "time (occasion)"
+ ],
+ "步": [
+  "bù",
+  "step"
+ ],
+ "海": [
+  "hǎi",
+  "sea"
+ ],
+ "漂亮": [
+  "piàoliang",
+  "beautiful"
+ ],
+ "火": [
+  "huǒ",
+  "fire"
+ ],
+ "点": [
+  "diǎn",
+  "a bit; dot"
+ ],
+ "爸爸": [
+  "bàba",
+  "dad"
+ ],
+ "现在": [
+  "xiànzài",
+  "now"
+ ],
+ "的": [
+  "de",
+  "('s; links a description to a noun)"
+ ],
+ "看": [
+  "kàn",
+  "to look; to see"
+ ],
+ "真": [
+  "zhēn",
+  "really"
+ ],
+ "着": [
+  "zhe",
+  "(ongoing state); 睡不着 zháo: can't fall asleep"
+ ],
+ "碰": [
+  "pèng",
+  "to touch; to bump"
+ ],
+ "种": [
+  "zhǒng",
+  "kind; type"
+ ],
+ "空": [
+  "kōng",
+  "empty"
+ ],
+ "站": [
+  "zhàn",
+  "to stand"
+ ],
+ "笑": [
+  "xiào",
+  "to smile; to laugh"
+ ],
+ "线": [
+  "xiàn",
+  "thread; line"
+ ],
+ "给": [
+  "gěi",
+  "to give; for"
+ ],
+ "绿": [
+  "lǜ",
+  "green"
+ ],
+ "红": [
+  "hóng",
+  "red"
+ ],
+ "聊": [
+  "liáo",
+  "to chat"
+ ],
+ "能": [
+  "néng",
+  "can"
+ ],
+ "脚": [
+  "jiǎo",
+  "foot"
+ ],
+ "脸色": [
+  "liǎnsè",
+  "look on one's face"
+ ],
+ "色": [
+  "sè",
+  "colour"
+ ],
+ "节": [
+  "jié",
+  "festival"
+ ],
+ "要": [
+  "yào",
+  "to want; must; to be about to"
+ ],
+ "让": [
+  "ràng",
+  "to let; to make (someone do)"
+ ],
+ "话": [
+  "huà",
+  "words; what is said"
+ ],
+ "说": [
+  "shuō",
+  "to say"
+ ],
+ "谁": [
+  "shéi",
+  "who"
+ ],
+ "走": [
+  "zǒu",
+  "to walk; to leave"
+ ],
+ "起": [
+  "qǐ",
+  "up; to rise"
+ ],
+ "跑": [
+  "pǎo",
+  "to run"
+ ],
+ "跟": [
+  "gēn",
+  "with"
+ ],
+ "路上": [
+  "lùshang",
+  "on the way"
+ ],
+ "身上": [
+  "shēnshang",
+  "on one's body"
+ ],
+ "过": [
+  "guo",
+  "(has happened before)"
+ ],
+ "还": [
+  "hái",
+  "still; also"
+ ],
+ "还是": [
+  "háishi",
+  "or; still"
+ ],
+ "这": [
+  "zhè",
+  "this"
+ ],
+ "这么": [
+  "zhème",
+  "so; this much"
+ ],
+ "那": [
+  "nà",
+  "that; in that case"
+ ],
+ "都": [
+  "dōu",
+  "all"
+ ],
+ "里": [
+  "lǐ",
+  "in; inside"
+ ],
+ "金": [
+  "jīn",
+  "gold"
+ ],
+ "长": [
+  "cháng",
+  "long"
+ ],
+ "首": [
+  "shǒu",
+  "(counting word for songs)"
+ ],
+ "难过": [
+  "nánguò",
+  "sad"
+ ],
+ "难看": [
+  "nánkàn",
+  "ugly"
+ ],
+ "雪": [
+  "xuě",
+  "snow"
+ ],
+ "风": [
+  "fēng",
+  "wind"
+ ],
+ "高": [
+  "gāo",
+  "tall; high"
+ ],
+ "每天": [
+  "měitiān",
+  "every day"
+ ],
+ "每个": [
+  "měige",
+  "every"
+ ],
+ "很多": [
+  "hěnduō",
+  "many; a lot"
+ ],
+ "第二天": [
+  "dì'èrtiān",
+  "the next day"
+ ],
+ "第三天": [
+  "dìsāntiān",
+  "the third day"
+ ],
+ "十一": [
+  "shíyī",
+  "eleven"
+ ],
+ "十二": [
+  "shí'èr",
+  "twelve"
+ ],
+ "二十": [
+  "èrshí",
+  "twenty"
+ ],
+ "猫头鹰": [
+  "māotóuyīng",
+  "owl"
+ ],
+ "大喊": [
+  "dàhǎn",
+  "to shout"
+ ],
+ "那天": [
+  "nàtiān",
+  "that day"
+ ],
+ "咚": [
+  "dōng",
+  "boom!"
+ ],
+ "没问题": [
+  "méi wèntí",
+  "no problem"
+ ],
+ "没事": [
+  "méishì",
+  "it's nothing; fine"
+ ],
+ "魔法": [
+  "mófǎ",
+  "magic"
+ ],
+ "星期二": [
+  "xīngqī'èr",
+  "Tuesday"
+ ],
+ "茶杯": [
+  "chábēi",
+  "teacup"
+ ],
+ "嘴里": [
+  "zuǐlǐ",
+  "in the mouth"
+ ],
+ "这个": [
+  "zhège",
+  "this one"
+ ],
+ "你好": [
+  "nǐhǎo",
+  "hello"
+ ],
+ "在一起": [
+  "zài yìqǐ",
+  "to be together"
+ ],
+ "放开": [
+  "fàngkāi",
+  "to let go"
+ ],
+ "做好": [
+  "zuòhǎo",
+  "to finish making"
+ ],
+ "大雨": [
+  "dàyǔ",
+  "heavy rain"
+ ],
+ "脱下": [
+  "tuōxià",
+  "to take off"
+ ],
+ "衣柜": [
+  "yīguì",
+  "wardrobe"
+ ],
+ "脚步声": [
+  "jiǎobùshēng",
+  "sound of footsteps"
+ ],
+ "山洞": [
+  "shāndòng",
+  "cave"
+ ],
+ "女巫": [
+  "nǚwū",
+  "witch"
+ ],
+ "屋子": [
+  "wūzi",
+  "room; small house"
+ ],
+ "时间": [
+  "shíjiān",
+  "time"
+ ]
+}
