@@ -2,7 +2,7 @@
 // content/overrides.json wins over the dictionary. Usage: npm run glossary
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import type { Gloss } from "../src/story.ts";
+import { wordsOf, type Gloss } from "../src/story.ts";
 import { loadStories, root } from "./files.ts";
 
 const url = "https://raw.githubusercontent.com/drkameleon/complete-hsk-vocabulary/main/complete.min.json";
@@ -20,8 +20,8 @@ const overrides = JSON.parse(readFileSync(join(root, "content/overrides.json"), 
 const glossary: Record<string, Gloss> = {};
 const missing = new Set<string>();
 for (const story of loadStories())
-  for (const { text, isWord, isName } of story.paragraphs.flat()) {
-    if (!isWord || isName || glossary[text]) continue;
+  for (const { text, isName } of wordsOf(story)) {
+    if (isName || glossary[text]) continue;
     const own = overrides[text];
     const forms = dictionary.get(text)?.f ?? [];
     // Capitalised readings are surnames.

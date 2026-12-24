@@ -1,4 +1,4 @@
-import { isHan, type Story } from "./story.ts";
+import { isHan, wordsOf, type Chapter, type Story } from "./story.ts";
 
 export type Level = "known" | "learning";
 export type Words = Record<string, Level>;
@@ -84,12 +84,12 @@ export interface Fit {
   byStatus: Record<Status, string[]>;
 }
 
-export function measure(story: Story, classify: (word: string) => Status): Fit {
+export function measure(part: Story | Chapter, classify: (word: string) => Status): Fit {
   const sets: Record<Status, Set<string>> = { known: new Set(), learning: new Set(), guessable: new Set(), new: new Set() };
   let total = 0;
   let fresh = 0;
-  for (const token of story.paragraphs.flat()) {
-    if (!token.isWord || token.isName) continue;
+  for (const token of wordsOf(part)) {
+    if (token.isName) continue;
     const status = classify(token.text);
     sets[status].add(token.text);
     total++;

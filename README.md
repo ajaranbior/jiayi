@@ -7,6 +7,8 @@
 - Stories are sorted by how well they fit your vocabulary.
 - Your word list stays in your browser. It is not part of this repository or the site.
 
+- Select a sentence, or tap a word and choose *Translate the whole sentence*, to see it in English.
+
 ## Your words
 
 1. Export *learning progress* from Hanly, and optionally your vocabulary from Skritter (TSV), into this folder.
@@ -18,7 +20,7 @@ In Claude Code, `/refresh-words` walks through this.
 
 ## Writing a story
 
-Add `content/stories/<id>.txt`: a header, then one paragraph per line with **spaces between words**. List names as `name: 哈利|Hālì|Harry`. For a reading that differs from the glossary, write `着|zháo`.
+Add `content/stories/<id>.txt`: a header, then one paragraph per line with **spaces between words**. Under each paragraph, a line starting with `>` holds its translation, with ` | ` between sentences; the tests fail if the counts differ. Longer stories are split with `# 中文 | English` chapter headings; aim for about 2,000 words that keep reusing the same few new ones. List names as `name: 哈利|Hālì|Harry`. For a reading that differs from the glossary, write `着|zháo`.
 
 ```
 npm run fit        # how well each story fits known.json

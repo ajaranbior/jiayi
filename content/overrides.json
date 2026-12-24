@@ -245,7 +245,7 @@
  ],
  "对": [
   "duì",
-  "right; correct"
+  "right; to; towards"
  ],
  "对不起": [
   "duìbuqǐ",
@@ -301,7 +301,7 @@
  ],
  "把": [
   "bǎ",
-  "(moves the object before the verb); counting word for chairs, umbrellas"
+  "(moves the object before the verb); counting word for chairs"
  ],
  "抖": [
   "dǒu",
@@ -509,7 +509,7 @@
  ],
  "过": [
   "guo",
-  "(has happened before)"
+  "(has happened before); to pass (time)"
  ],
  "还": [
   "hái",
@@ -694,5 +694,449 @@
  "时间": [
   "shíjiān",
   "time"
+ ],
+ "三百": [
+  "sānbǎi",
+  "three hundred"
+ ],
+ "第三": [
+  "dìsān",
+  "third"
+ ],
+ "第一": [
+  "dìyī",
+  "first"
+ ],
+ "第二": [
+  "dì'èr",
+  "second"
+ ],
+ "星期五": [
+  "xīngqīwǔ",
+  "Friday"
+ ],
+ "一千": [
+  "yìqiān",
+  "one thousand"
+ ],
+ "好玩": [
+  "hǎowán",
+  "fun"
+ ],
+ "星期三": [
+  "xīngqīsān",
+  "Wednesday"
+ ],
+ "星期四": [
+  "xīngqīsì",
+  "Thursday"
+ ],
+ "吃掉": [
+  "chīdiào",
+  "to eat up"
+ ],
+ "更": [
+  "gèng",
+  "more; even more"
+ ],
+ "张": [
+  "zhāng",
+  "(counting word for sheets of paper)"
+ ],
+ "棵": [
+  "kē",
+  "(counting word for trees)"
+ ],
+ "块": [
+  "kuài",
+  "piece"
+ ],
+ "干": [
+  "gān",
+  "dry"
+ ],
+ "活": [
+  "huó",
+  "to live; to be alive"
+ ],
+ "本": [
+  "běn",
+  "(counting word for books)"
+ ],
+ "半": [
+  "bàn",
+  "half"
+ ],
+ "停": [
+  "tíng",
+  "to stop"
+ ],
+ "读": [
+  "dú",
+  "to read aloud"
+ ],
+ "听": [
+  "tīng",
+  "to listen; to hear"
+ ],
+ "用": [
+  "yòng",
+  "to use; with"
+ ],
+ "放": [
+  "fàng",
+  "to put"
+ ],
+ "水": [
+  "shuǐ",
+  "water"
+ ],
+ "页": [
+  "yè",
+  "page"
+ ],
+ "字": [
+  "zì",
+  "character; written word"
+ ],
+ "找": [
+  "zhǎo",
+  "to look for"
+ ],
+ "捡": [
+  "jiǎn",
+  "to pick up"
+ ],
+ "近": [
+  "jìn",
+  "near; close"
+ ],
+ "晚": [
+  "wǎn",
+  "late"
+ ],
+ "哇": [
+  "wā",
+  "wow!"
+ ],
+ "票": [
+  "piào",
+  "ticket"
+ ],
+ "买": [
+  "mǎi",
+  "to buy"
+ ],
+ "等": [
+  "děng",
+  "to wait"
+ ],
+ "嗯": [
+  "ǹg",
+  "mm; hm"
+ ],
+ "别的": [
+  "biéde",
+  "other"
+ ],
+ "布": [
+  "bù",
+  "cloth"
+ ],
+ "分": [
+  "fēn",
+  "minute; to divide"
+ ],
+ "多": [
+  "duō",
+  "many; more"
+ ],
+ "少": [
+  "shǎo",
+  "few"
+ ],
+ "几": [
+  "jǐ",
+  "several; how many"
+ ],
+ "借": [
+  "jiè",
+  "to borrow"
+ ],
+ "拉": [
+  "lā",
+  "to pull"
+ ],
+ "怕": [
+  "pà",
+  "to fear"
+ ],
+ "发抖": [
+  "fādǒu",
+  "to tremble"
+ ],
+ "点头": [
+  "diǎntóu",
+  "to nod"
+ ],
+ "鸟": [
+  "niǎo",
+  "bird"
+ ],
+ "大炮": [
+  "dàpào",
+  "cannon"
+ ],
+ "一起": [
+  "yìqǐ",
+  "together"
+ ],
+ "不用": [
+  "búyòng",
+  "no need to"
+ ],
+ "不行": [
+  "bùxíng",
+  "no way; won't do"
+ ],
+ "云": [
+  "yún",
+  "cloud"
+ ],
+ "回": [
+  "huí",
+  "to go back"
+ ],
+ "声": [
+  "shēng",
+  "sound; voice"
+ ],
+ "天上": [
+  "tiānshàng",
+  "in the sky"
+ ],
+ "头": [
+  "tóu",
+  "head"
+ ],
+ "好看": [
+  "hǎokàn",
+  "good (book, film); good-looking"
+ ],
+ "带": [
+  "dài",
+  "to bring; to take along"
+ ],
+ "开": [
+  "kāi",
+  "to open"
+ ],
+ "成": [
+  "chéng",
+  "to become; into"
+ ],
+ "新": [
+  "xīn",
+  "new"
+ ],
+ "猫": [
+  "māo",
+  "cat"
+ ],
+ "熊": [
+  "xióng",
+  "bear"
+ ],
+ "短": [
+  "duǎn",
+  "short"
+ ],
+ "纸": [
+  "zhǐ",
+  "paper"
+ ],
+ "过去": [
+  "guòqù",
+  "to go over (there)"
+ ],
+ "过来": [
+  "guòlái",
+  "to come over (here)"
+ ],
+ "这里": [
+  "zhèlǐ",
+  "here"
+ ],
+ "颜色": [
+  "yánsè",
+  "colour"
+ ],
+ "演出": [
+  "yǎnchū",
+  "show; performance"
+ ],
+ "泥": [
+  "ní",
+  "mud"
+ ],
+ "所有": [
+  "suǒyǒu",
+  "all"
+ ],
+ "准备": [
+  "zhǔnbèi",
+  "to prepare; (准备好) ready"
+ ],
+ "高兴": [
+  "gāoxìng",
+  "happy; glad"
+ ],
+ "星期": [
+  "xīngqī",
+  "week"
+ ],
+ "旧": [
+  "jiù",
+  "old (not new)"
+ ],
+ "透明": [
+  "tòumíng",
+  "transparent"
+ ],
+ "坏": [
+  "huài",
+  "broken; bad"
+ ],
+ "听见": [
+  "tīngjiàn",
+  "to hear"
+ ],
+ "假装": [
+  "jiǎzhuāng",
+  "to pretend"
+ ],
+ "树": [
+  "shù",
+  "tree"
+ ],
+ "花": [
+  "huā",
+  "flower"
+ ],
+ "书": [
+  "shū",
+  "book"
+ ],
+ "门": [
+  "mén",
+  "door"
+ ],
+ "黑": [
+  "hēi",
+  "dark; black"
+ ],
+ "冷": [
+  "lěng",
+  "cold"
+ ],
+ "光": [
+  "guāng",
+  "light"
+ ],
+ "车": [
+  "chē",
+  "car"
+ ],
+ "土": [
+  "tǔ",
+  "dirt; earth"
+ ],
+ "飞": [
+  "fēi",
+  "to fly"
+ ],
+ "玩": [
+  "wán",
+  "to play"
+ ],
+ "问": [
+  "wèn",
+  "to ask"
+ ],
+ "请": [
+  "qǐng",
+  "please; to invite"
+ ],
+ "见": [
+  "jiàn",
+  "to see; to meet"
+ ],
+ "进": [
+  "jìn",
+  "to enter"
+ ],
+ "出": [
+  "chū",
+  "to go out; out"
+ ],
+ "完": [
+  "wán",
+  "to finish"
+ ],
+ "往": [
+  "wǎng",
+  "towards"
+ ],
+ "路": [
+  "lù",
+  "road; way"
+ ],
+ "忙": [
+  "máng",
+  "busy"
+ ],
+ "命令": [
+  "mìnglìng",
+  "order; command"
+ ],
+ "难": [
+  "nán",
+  "difficult"
+ ],
+ "地方": [
+  "dìfang",
+  "place; part"
+ ],
+ "到底": [
+  "dàodǐ",
+  "(in questions) on earth; after all"
+ ],
+ "麻烦": [
+  "máfan",
+  "troublesome; trouble"
+ ],
+ "味道": [
+  "wèidao",
+  "taste"
+ ],
+ "紧张": [
+  "jǐnzhāng",
+  "nervous"
+ ],
+ "突然": [
+  "tūrán",
+  "suddenly"
+ ],
+ "错": [
+  "cuò",
+  "wrong; mistake"
+ ],
+ "蓝": [
+  "lán",
+  "blue"
+ ],
+ "跳舞": [
+  "tiàowǔ",
+  "to dance"
  ]
 }

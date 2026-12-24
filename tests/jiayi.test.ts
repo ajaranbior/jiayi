@@ -2,7 +2,7 @@ import { expect, test } from "vitest";
 import glossaryJson from "../content/glossary.json";
 import { loadStories } from "../scripts/files.ts";
 import { makeClassifier, measure, merge, parseHanly, parseSkritter, parseWordFile } from "../src/known.ts";
-import { parseStory, type Gloss } from "../src/story.ts";
+import { parseStory, sentencesOf, textOf, wordsOf, type Gloss } from "../src/story.ts";
 
 const item = (progressPercent: number) => ({ progressPercent, learningStatus: "learningInProgress" });
 
@@ -39,8 +39,25 @@ test("fit ignores names and punctuation", () => {
   expect(fit.byStatus.new).toEqual(["茶"]);
 });
 
+const HEAD = "---\ntitle: 一\nenglish: a\nworld: b\nsummary: c\n---\n";
+test("sentences keep speech together with its speaker, and line up with translations", () => {
+  const story = parseStory("x", `${HEAD}“ 走 ！ ” 他 说 。 “ 好 吗 ？ ！ ” 她 笑 了 。\n> "Go!" he said. | "OK?!" She laughed.\n`);
+  expect(story.chapters[0]!.paragraphs[0]!.map((s) => [textOf(s.tokens), s.english])).toEqual([
+    ["“走！”他说。", '"Go!" he said.'], ["“好吗？！”她笑了。", '"OK?!" She laughed.'],
+  ]);
+  expect(() => parseStory("x", `${HEAD}他 走 。 她 走 。\n> He goes.\n`)).toThrow(/2 sentences but 1/);
+});
+
+test("chapters", () => {
+  const story = parseStory("x", `${HEAD}# 一 | One\n他 走 。\n# 二 | Two\n她 走 。\n`);
+  expect(story.chapters.map((c) => [c.title, c.english, c.paragraphs.length])).toEqual([["一", "One", 1], ["二", "Two", 1]]);
+  expect(wordsOf(story)).toHaveLength(4);
+  expect(wordsOf(story.chapters[1]!).map((t) => t.text)).toEqual(["她", "走"]);
+});
+
 const glossary: Record<string, Gloss> = glossaryJson;
-test.each(loadStories().map((s) => [s.id, s] as const))("%s: every word has pinyin and a meaning", (_, story) => {
-  const missing = story.paragraphs.flat().filter((t) => t.isWord && !t.isName && !(glossary[t.text]?.pinyin && glossary[t.text]?.meaning));
+test.each(loadStories().map((s) => [s.id, s] as const))("%s: every word has pinyin and a meaning, every sentence a translation", (_, story) => {
+  const missing = wordsOf(story).filter((t) => !t.isName && !(glossary[t.text]?.pinyin && glossary[t.text]?.meaning));
   expect(missing.map((t) => t.text)).toEqual([]);
+  expect(sentencesOf(story).filter((s) => !s.english).map((s) => textOf(s.tokens))).toEqual([]);
 });
