@@ -183,17 +183,17 @@ function reader(story: Story) {
     personal
       ? h("div", { class: "key" }, h("span", { class: "new" }, "New"), h("span", { class: "learning" }, "Learning"), h("span", { class: "guessable" }, "New, known characters"))
       : h("p", { class: "soft" }, "Tap any word for its meaning. Load your words to see which are new."),
-    h("article", {
+    h("div", { class: "spread" }, h("article", {
       class: pinyin === "none" ? "text" : "text ruby", lang: "zh-CN",
       onclick: (e: Event) => open(e.target),
       onkeydown: (e: KeyboardEvent) => { if ((e.key === "Enter" || e.key === " ") && open(e.target)) e.preventDefault(); },
     }, ...story.paragraphs.map((p) => h("p", {}, ...p.map(word)))),
-    ...(personal && freshList.length ? [
+    personal && freshList.length > 0 && h("aside", {},
       h("h2", {}, "Words to learn from this story"),
       h("ul", { class: "list" }, ...freshList.map((text) =>
         h("li", {}, h("button", { onclick: () => openWord({ text, isWord: true, isName: false }, story) },
           zh(text), h("span", {}, h("strong", {}, glossary[text]?.pinyin ?? ""), ` ${glossary[text]?.meaning ?? ""}`))))),
-    ] : []),
+    )),
   );
 }
 
