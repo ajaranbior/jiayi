@@ -2,11 +2,15 @@
 title: 衣柜里的雪
 english: Snow in the Wardrobe
 world: Narnia
-summary: Lucy hides in a wardrobe and keeps walking. Her new friend has a secret.
+summary: Lucy finds a winter forest in a wardrobe. Her friend there is in danger because of her.
 name: 露西|Lùxī|Lucy
 name: 图姆纳斯|Túmǔnàsī|Mr Tumnus
 name: 纳尼亚|Nàníyà|Narnia
+name: 彼得|Bǐdé|Peter
+name: 苏珊|Sūshān|Susan
+name: 爱德蒙|Àidéméng|Edmund
 ---
+# 衣柜里的雪 | Snow in the Wardrobe
 外面 一直 在 下雨 ， 四 个 孩子 都 觉得 很 无聊 。
 > It kept raining outside, and the four children were all bored.
 “ 我们 来 玩 捉迷藏 吧 ！ ” 露西 说 。 她 是 最 小 的 一 个 。
@@ -61,3 +65,202 @@ name: 纳尼亚|Nàníyà|Narnia
 > Lucy ran out of the wardrobe and shouted, "I'm back! | I'm fine!"
 哥哥 看 着 她 。 “ 你 在 说 什么 ？ ” 他 说 。 “ 我 才 数|shǔ 到 十 。 ”
 > Her brother looked at her. | "What are you talking about?" he said. | "I've only counted to ten."
+# 没有人相信她 | Nobody Believes Her
+“ 衣柜 里 有 一 个 森林 ！ ” 露西 说 。 “ 那里 是 冬天 。 我 认识 了 一 个 朋友 ， 他 有 羊 的 脚 。 ”
+> "There's a forest in the wardrobe!" said Lucy. | "It's winter there. | I made a friend, and he has goat's feet."
+大哥 彼得 看 了 看 姐姐 苏珊 。 他们 走 进 屋子 ， 打开 了 衣柜 。
+> Her eldest brother Peter looked at her sister Susan. | They went into the room and opened the wardrobe.
+衣柜 里 只 有 旧 衣服 。 彼得 敲 了 敲 后面 。 那里 没有 树 ， 没有 雪 ， 只 有 木头 。
+> There were only old clothes in the wardrobe. | Peter knocked on the back of it. | There were no trees there and no snow, only wood.
+“ 露西 ， 这个 笑话 不 好笑 ， ” 苏珊 说 。
+> "Lucy, this joke isn't funny," said Susan.
+“ 这 不 是 笑话 ！ ”
+> "It isn't a joke!"
+“ 我 也 有 一 个 朋友 ， ” 小 哥哥 爱德蒙 说 。 “ 他 住 在 我 的 口袋 里 。 他 有 鱼 的 头 。 ”
+> "I have a friend too," said Edmund, the younger brother. | "He lives in my pocket. | He has a fish's head."
+露西 哭 着 跑 出 了 屋子 。
+> Lucy ran out of the room, crying.
+那天 晚上 ， 她 睡 不 着|zháo 。 她 一直 在 想 图姆纳斯 。 女巫 知道 了 吗 ？ 他 现在 安全 吗 ？
+> That night she couldn't sleep. | She kept thinking about Tumnus. | Did the witch know? | Was he safe now?
+外面 还 在 下雨 。 露西 起床 ， 走 到 衣柜 前面 。 她 的 手 在 发抖 。 她 打开 了 门 。
+> It was still raining outside. | Lucy got up and walked to the wardrobe. | Her hand was trembling. | She opened the door.
+里面 很 黑 。 旧 衣服 很 软 ， 很 暖和 。 一 步 ， 两 步 ， 三 步 … …
+> It was dark inside. | The old clothes were soft and warm. | One step, two steps, three steps...
+她 的 脚 碰 到 了 雪 。
+> Her foot touched snow.
+“ 露西 ， 你 在 做 什么 ？ ” 后面 有 一 个 声音 说 。 “ 你 又 在 玩 你 的 … … 啊 ！ 好 冷 ！ ”
+> "Lucy, what are you doing?" said a voice behind her. | "Are you playing your silly... ah! | It's cold!"
+爱德蒙 站 在 雪 里 ， 穿 着 睡衣 。 他 看 了 看 树 ， 看 了 看 路灯 ， 看 了 看 露西 。
+> Edmund was standing in the snow in his pyjamas. | He looked at the trees, looked at the street lamp, and looked at Lucy.
+他 很 长 时间 没有 说话 。
+> He didn't speak for a long time.
+“ 对不起 ， ” 他 最后 说 。 “ 我 的 口袋 里 没有 朋友 。 ”
+> "I'm sorry," he said at last. | "There's no friend in my pocket."
+“ 我 知道 ， ” 露西 说 。
+> "I know," said Lucy.
+“ 你 说 的 都 是 真的 。 ”
+> "Everything you said was true."
+“ 我 知道 ， ” 露西 又 说 。 她 拿 了 两 件 旧 衣服 ， 给 了 他 一 件 。 “ 穿 上 吧 。 我们 去 找 图姆纳斯 。 ”
+> "I know," said Lucy again. | She took two old coats and gave him one. | "Put this on. | We're going to find Tumnus."
+# 倒了的椅子 | The Fallen Chair
+森林 里 很 安静 。 太 安静 了 。 没有 鸟 ， 没有 脚步声 ， 只 有 雪 。
+> The forest was quiet. | Too quiet. | There were no birds and no footsteps, only snow.
+“ 他 的 家 就 在 前面 ， ” 露西 说 。 “ 他 会 给 我们 茶 和 蛋糕 。 ”
+> "His home is just ahead," said Lucy. | "He'll give us tea and cake."
+可是 ， 山洞 的 门 倒 在 雪 里 。 里面 没有 火 ， 也 没有 灯 。 一 把 小 椅子 倒 了 ， 地上 都 是 书 。 茶杯 里 的 茶 已经 变 成 了 冰 。
+> But the door of the cave was lying in the snow. | There was no fire inside, and no light. | One of the little chairs had fallen over, and there were books all over the floor. | The tea in the teacups had turned to ice.
+露西 坐 在 地上 。 “ 女巫 知道 了 ， ” 她 小声 说 。 “ 她 知道 他 没有 把 我 交给 她 。 都 是 因为 我 。 ”
+> Lucy sat down on the floor. | "The witch found out," she said quietly. | "She knows he didn't hand me over to her. | It's all because of me."
+“ 不 是 因为 你 ， ” 爱德蒙 说 。 “ 是 因为 女巫 。 ”
+> "It's not because of you," said Edmund. | "It's because of the witch."
+门口 有 一 把 旧 伞 。 露西 认识 它 。 那 是 图姆纳斯 的 伞 。 她 把 伞 拿 起来 。
+> By the door was an old umbrella. | Lucy recognised it. | It was Tumnus's umbrella. | She picked it up.
+“ 你们 不 应该 来 这里 ， ” 一 个 很 小 的 声音 说 。
+> "You shouldn't have come here," said a very small voice.
+椅子 下面 坐 着 一 只 老鼠 。 他 戴 着 一 个 很 小 的 帽子 。
+> Under the chair sat a mouse. | He was wearing a tiny hat.
+“ 你 看见 图姆纳斯 了 吗 ？ ” 露西 问 。
+> "Have you seen Tumnus?" asked Lucy.
+“ 女巫 的 熊 把 他 带 走 了 ， ” 老鼠 说 。 “ 他 在 女巫 的 城堡 里 。 去 城堡 的 人 都 没有 回来 。 ”
+> "The witch's bears took him away," said the mouse. | "He's in the witch's castle. | Nobody who goes to the castle ever comes back."
+“ 她 对 他们 做 了 什么 ？ ”
+> "What did she do to them?"
+老鼠 的 声音 更 小 了 。 “ 她 把 他们 变 成 雪人 。 ”
+> The mouse's voice got even smaller. | "She turns them into snowmen."
+爱德蒙 的 脸 白 了 。 “ 为什么 这里 一直 是 冬天 ？ ” 他 问 。
+> Edmund's face went white. | "Why is it always winter here?" he asked.
+“ 以前 我们 有 夏天 ， ” 老鼠 说 。 “ 我 爷爷 见 过 。 有 一 年 夏天 ， 女巫 把 夏天 抢 走 了 。 她 把 它 放 在 一 个 小 盒子 里 。 盒子 在 她 的 椅子 下面 。 她 每天 晚上 都 坐 在 上面 。 ”
+> "We used to have summers," said the mouse. | "My grandfather saw them. | One summer, the witch stole the summer. | She put it in a little box. | The box is under her chair. | She sits on it every night."
+露西 站 了 起来 。 她 是 四 个 孩子 里 最 小 的 一 个 。 她 的 脚 很 冷 ， 她 也 很 害怕 。
+> Lucy stood up. | She was the youngest of the four children. | Her feet were cold, and she was scared too.
+“ 城堡 在 哪里 ？ ” 她 问 。
+> "Where is the castle?" she asked.
+“ 在 两 个 山 中间 ， ” 老鼠 说 。 他 看 着 露西 ， 然后 脱下 了 他 的 小 帽子 。 “ 小心 一点儿 。 有的 树 会 听 你们 说话 。 ”
+> "Between two mountains," said the mouse. | He looked at Lucy, and then took off his little hat. | "Be careful. | Some of the trees will listen to what you say."
+# 女巫的城堡 | The Witch's Castle
+他们 在 雪 里 走 了 很 长 时间 。 爱德蒙 没有 再 说 笑话 。 露西 觉得 冷 的 时候 ， 他 就 拉 着 她 的 手 。
+> They walked through the snow for a long time. | Edmund didn't make any more jokes. | When Lucy felt cold, he held her hand.
+城堡 是 用 冰 做 的 。 它 很 漂亮 ， 可是 一 个 灯 都 没有 。 门 开 着 。
+> The castle was made of ice. | It was beautiful, but there wasn't a single light. | The door was open.
+“ 门 为什么 开 着 ？ ” 爱德蒙 小声 问 。
+> "Why is the door open?" asked Edmund quietly.
+“ 因为 没有 人 想 进去 ， ” 露西 说 。
+> "Because nobody wants to go in," said Lucy.
+城堡 里 都 是 雪人 。 有 大 的 ， 有 小 的 。 有 一 个 雪人 在 跑 。 有 一 个 雪人 在 哭 。 他们 都 不 动 。
+> The castle was full of snowmen. | There were big ones and little ones. | One snowman was running. | One snowman was crying. | None of them moved.
+露西 一 个 一 个 地 看 。 最后 ， 她 看见 了 一 个 雪人 。 他 有 羊 的 脚 ， 还有 一 条 长 长 的 尾巴 。
+> Lucy looked at them one by one. | At last she saw one snowman. | He had goat's feet, and a long, long tail.
+“ 图姆纳斯 ！ ”
+> "Tumnus!"
+他 没有 回答 。 他 的 眼睛 是 冰 做 的 。
+> He didn't answer. | His eyes were made of ice.
+“ 我们 来 晚 了 ， ” 爱德蒙 说 。
+> "We're too late," said Edmund.
+露西 没有 听 他 说话 。 她 脱下 自己 的 旧 衣服 ， 给 图姆纳斯 穿 上 。 衣服 很 软 ， 还 很 暖和 。
+> Lucy didn't listen to him. | She took off her old coat and put it on Tumnus. | The coat was soft, and still warm.
+“ 你 会 生病 的 ！ ” 爱德蒙 说 。
+> "You'll get ill!" said Edmund.
+“ 他 给 了 我 茶 ， ” 露西 说 。 “ 他 给 了 我 蛋糕 。 他 告诉 我 ， 以前 夏天 的 时候 ， 大家 晚上 都 在 森林 里 唱歌 跳舞 。 ”
+> "He gave me tea," said Lucy. | "He gave me cake. | He told me that in the old summers, everyone used to sing and dance in the forest at night."
+爱德蒙 看 着 她 。 然后 他 也 脱下 了 衣服 ， 放 在 图姆纳斯 的 头 上 。 “ 那 我们 就 唱歌 吧 ， ” 他 说 。 “ 我 唱 得 不 好 。 ”
+> Edmund looked at her. | Then he took off his coat too, and put it on Tumnus's head. | "Then let's sing," he said. | "I'm not good at singing."
+他们 开始 唱歌 。 他们 唱 夏天 ， 唱 大海 ， 唱 水果 和 花 。 爱德蒙 真的 唱 得 不 好 。
+> They began to sing. | They sang about summer, about the sea, about fruit and flowers. | Edmund really was not good at singing.
+一 滴 水 掉 在 了 地上 。
+> A drop of water fell on the floor.
+又 一 滴 。 图姆纳斯 的 眼睛 动 了 一下 。
+> Then another. | Tumnus's eyes moved a little.
+“ 露西 ？ ” 他 小声 说 。 “ 是 你 吗 ？ 你 为什么 回来 ？ 这里 很 危险 ！ ”
+> "Lucy?" he said softly. | "Is that you? | Why did you come back? | It's dangerous here!"
+“ 你 忘记 了 你 的 伞 ， ” 露西 说 。
+> "You forgot your umbrella," said Lucy.
+图姆纳斯 笑 了 ， 然后 又 哭 了 。 可是 ， 他 的 脸色 突然 变 了 。
+> Tumnus laughed, and then cried again. | But suddenly his face changed.
+他们 听到 了 脚步声 。
+> They heard footsteps.
+“ 谁 ， ” 一 个 很 冷 的 声音 问 ， “ 在 我 的 家里 唱歌 ？ ”
+> "Who," asked a very cold voice, "is singing in my home?"
+# 夏天的盒子 | The Box of Summer
+女巫 很 高 ， 很 白 。 她 走路 的 时候 ， 地板 都 变 成 了 冰 。
+> The witch was very tall and very white. | When she walked, the floor turned to ice.
+“ 两 个 孩子 ， ” 她 说 。 “ 我 已经 很 长 时间 没有 新 的 雪人 了 。 ”
+> "Two children," she said. | "I haven't had a new snowman for a long time."
+爱德蒙 站 在 露西 前面 。 他 很 害怕 ， 可是 他 没有 跑 。
+> Edmund stood in front of Lucy. | He was scared, but he didn't run.
+露西 看见 了 女巫 的 椅子 。 椅子 下面 有 一 个 小 盒子 。 盒子 里 有 一点儿 光 ， 金 色 的 光 。
+> Lucy saw the witch's chair. | Under the chair was a little box. | There was a bit of light in the box, golden light.
+“ 你 为什么 抢 走 夏天 ？ ” 露西 大声 问 。
+> "Why did you steal the summer?" Lucy asked loudly.
+女巫 停 了 一下 。 从来 没有 人 问 过 她 这个 问题 。
+> The witch paused. | Nobody had ever asked her this question.
+“ 夏天 的 时候 ， 他们 每天 晚上 都 跳舞 ， ” 她 说 。 “ 我 在 城堡 里 听到 他们 的 歌 。 我 等 了 一百 年 。 没有 人 请 我 去 。 没有 人 ！ 所以 我 想 ： 如果 没有 夏天 ， 就 没有 人 跳舞 了 。 ”
+> "In summer, they danced every night," she said. | "I heard their songs in my castle. | I waited a hundred years. | Nobody invited me. | Nobody! | So I thought: if there's no summer, then nobody will dance."
+城堡 里 很 安静 。
+> The castle was very quiet.
+“ 我们 都 很 怕 你 ， ” 图姆纳斯 小声 说 。 “ 对不起 。 我们 应该 请 你 的 。 ”
+> "We were all afraid of you," said Tumnus quietly. | "I'm sorry. | We should have invited you."
+“ 太 晚 了 ， ” 女巫 说 。 她 的 手 开始 发光 。
+> "It's too late," said the witch. | Her hand began to glow.
+“ 爱德蒙 ， 盒子 ！ ” 露西 大喊 。
+> "Edmund, the box!" shouted Lucy.
+爱德蒙 跑 到 椅子 下面 ， 拿 到 了 盒子 。 女巫 回头 看 他 。 露西 马上 打开 了 图姆纳斯 的 旧 伞 。 女巫 的 魔法 碰 到 了 伞 ， 变 成 了 雪 ， 掉 在 地上 。
+> Edmund ran under the chair and got the box. | The witch turned to look at him. | Lucy opened Tumnus's old umbrella at once. | The witch's magic hit the umbrella, turned into snow, and fell to the floor.
+“ 打 不 开 ！ ” 爱德蒙 大喊 。
+> "It won't open!" shouted Edmund.
+“ 给 我 ！ ” 图姆纳斯 说 。 可是 他 也 打 不 开 。
+> "Give it to me!" said Tumnus. | But he couldn't open it either.
+露西 拿 着 盒子 ， 看 着 女巫 。 女巫 的 脸 很 冷 ， 可是 她 的 眼睛 很 难过 。
+> Lucy held the box and looked at the witch. | The witch's face was cold, but her eyes were sad.
+露西 走 到 女巫 的 前面 。
+> Lucy walked up to the witch.
+“ 夏天 回来 的 时候 ， ” 她 说 ， “ 我们 要 在 森林 里 跳舞 。 我 请 你 来 。 ”
+> "When the summer comes back," she said, "we're going to dance in the forest. | I'm inviting you."
+女巫 没有 动 。 过 了 很 长 时间 ， 一 滴 水 从 她 的 眼睛 里 掉 出来 ， 掉 在 了 盒子 上 。
+> The witch didn't move. | After a long time, a drop of water fell from her eyes and landed on the box.
+盒子 开 了 。
+> The box opened.
+# 夏天的圣诞节 | Christmas in Summer
+夏天 从 盒子 里 跑 了 出来 。
+> Summer came running out of the box.
+它 先 跑 过 城堡 。 冰 变 成 了 水 ， 雪人 都 开始 动 了 。 在 跑 的 雪人 停 了 。 在 哭 的 雪人 笑 了 。
+> First it ran through the castle. | The ice turned to water, and the snowmen all began to move. | The running snowman stopped. | The crying snowman laughed.
+然后 它 跑 进 森林 。 树 变 绿 了 ， 鸟 回来 了 ， 到处 都 是 花 。 天 是 蓝 的 。 爱德蒙 从来 没有 见 过 这么 蓝 的 天 。
+> Then it ran into the forest. | The trees turned green, the birds came back, and there were flowers everywhere. | The sky was blue. | Edmund had never seen such a blue sky.
+“ 我 的 爷爷 说 得 对 ！ ” 老鼠 大喊 。 他 把 他 的 小 帽子 扔 到 了 天上 。
+> "My grandfather was right!" shouted the mouse. | He threw his little hat into the sky.
+那天 晚上 ， 大家 都 来 到 了 路灯 下面 。
+> That night, everyone came to the street lamp.
+“ 一百 年 没有 圣诞节 了 ， ” 图姆纳斯 说 。 “ 我 不 想 再 等 到 冬天 。 我们 今天 就 过 圣诞节 吧 ！ ”
+> "There hasn't been a Christmas for a hundred years," said Tumnus. | "I don't want to wait until winter. | Let's have Christmas today!"
+他们 在 树 上 放 了 水果 和 花 。 图姆纳斯 做 了 十 个 蛋糕 。 老鼠 唱 了 一 首 很 长 的 歌 。 大家 都 开始 跳舞 。
+> They put fruit and flowers on a tree. | Tumnus made ten cakes. | The mouse sang a very long song. | Everyone began to dance.
+突然 ， 歌声 停 了 。 女巫 站 在 树 后面 。 她 没有 那么 高 了 ， 也 没有 那么 白 了 。 她 看 着 地上 ， 不 知道 应该 做 什么 。
+> Suddenly the singing stopped. | The witch was standing behind a tree. | She wasn't so tall any more, and not so white. | She looked at the ground and didn't know what to do.
+没有 人 说话 。
+> Nobody spoke.
+露西 走 过去 ， 拉 着 她 的 手 。 她 的 手 还 有 一点儿 冷 。
+> Lucy went over and took her hand. | Her hand was still a little cold.
+“ 我 不 会 跳舞 ， ” 女巫 小声 说 。
+> "I can't dance," said the witch quietly.
+“ 没关系 ， ” 露西 说 。 “ 爱德蒙 也 不 会 唱歌 。 ”
+> "That's all right," said Lucy. | "Edmund can't sing either."
+图姆纳斯 笑 了 。 然后 ， 大家 又 开始 唱歌 。 女巫 跳 得 很 慢 ， 也 很 奇怪 ， 可是 她 跳 了 一 个 晚上 。
+> Tumnus laughed. | Then everyone began to sing again. | The witch danced slowly, and strangely, but she danced all night.
+早上 ， 露西 和 爱德蒙 要 回家 了 。 图姆纳斯 把 那 把 旧 伞 给 了 露西 。
+> In the morning, Lucy and Edmund had to go home. | Tumnus gave Lucy the old umbrella.
+“ 这里 现在 不 下雪 了 ， ” 他 说 。 “ 可是 你们 那里 一直 在 下雨 。 ”
+> "It doesn't snow here now," he said. | "But it's always raining where you live."
+“ 我 会 回来 的 ， ” 露西 说 。
+> "I'll come back," said Lucy.
+“ 我 知道 ， ” 图姆纳斯 说 。 “ 我 会 准备 好 茶 。 ”
+> "I know," said Tumnus. | "I'll have the tea ready."
+他们 走 过 森林 ， 走 过 旧 衣服 ， 走 出 了 衣柜 。 彼得 和 苏珊 站 在 那里 。
+> They walked through the forest, through the old clothes, and out of the wardrobe. | Peter and Susan were standing there.
+“ 你们 为什么 不 睡觉 ？ ” 苏珊 问 。 “ 你们 的 衣服 上 为什么 都 是 花 ？ ”
+> "Why aren't you asleep?" asked Susan. | "Why are your clothes covered in flowers?"
+露西 看 了 看 爱德蒙 。 爱德蒙 笑 了 。
+> Lucy looked at Edmund. | Edmund smiled.
+“ 露西 说 的 都 是 真的 ， ” 他 说 。 “ 你们 想 喝 茶 吗 ？ ”
+> "Everything Lucy said is true," he said. | "Would you like some tea?"
+露西 拿 着 旧 伞 ， 又 打开 了 衣柜 的 门 。
+> Lucy took the old umbrella and opened the wardrobe door again.

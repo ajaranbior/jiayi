@@ -26,6 +26,8 @@ const save = (key: string, value: unknown) => localStorage.setItem(`jiayi.${key}
 
 let words = load<Words>("words", {});
 let marks = load<Record<string, boolean>>("marks", {});
+/** Names the reader has learned. Kept apart from marks: knowing 哈利 doesn't mean knowing 利. */
+const knownNames = new Set(load<string[]>("names", []));
 /** Last chapter opened in each story, counted from 0. */
 const places = load<Record<string, number>>("places", {});
 let pinyin = load<Pinyin>("pinyin", "new");
@@ -122,6 +124,12 @@ function openWord(token: Token, story: Story, sentence?: Sentence) {
     closeDialog();
     renderInPlace();
   };
+  const markName = () => {
+    if (!knownNames.delete(token.text)) knownNames.add(token.text);
+    save("names", [...knownNames]);
+    closeDialog();
+    renderInPlace();
+  };
   const translated = h("div", { class: "translated" });
   if (sentence) {
     const show = h("button", { class: "plain link", onclick: () => translated.replaceChildren(...translation([sentence])) }, "Translate the whole sentence");
@@ -134,7 +142,9 @@ function openWord(token: Token, story: Story, sentence?: Sentence) {
     h("p", { class: "soft" }, token.isName ? "Name" : LABEL[status]),
     sentence && translated,
     h("div", { class: "tools" },
-      !token.isName && (status === "known"
+      token.isName
+        ? h("button", { class: "primary", onclick: markName }, knownNames.has(token.text) ? "Underline this name" : "I know this name")
+        : (status === "known"
         ? h("button", { onclick: () => mark(false) }, "I don't know this")
         : h("button", { class: "primary", onclick: () => mark(true) }, "I know this")),
       h("button", { onclick: () => speak(token.text) }, "Listen"),
@@ -181,7 +191,7 @@ function reader(story: Story, at: number) {
 
   const word = (token: Token, sentence: Sentence): Node | string => {
     if (!token.isWord) return token.text;
-    const status = personal && !token.isName ? classify(token.text) : "known";
+    const status = token.isName ? (knownNames.has(token.text) ? "known" : "name") : personal ? classify(token.text) : "known";
     const gloss = story.names[token.text] ?? glossary[token.text];
     const showPinyin = pinyin === "all" || (pinyin === "new" && (status === "new" || status === "learning"));
     const index = tokens.push({ token, sentence }) - 1;
@@ -229,11 +239,11 @@ function reader(story: Story, at: number) {
         ? speechSynthesis.cancel()
         : speak(chapter.paragraphs.map((p) => p.map((s) => textOf(s.tokens)).join("")).join("\n")) }, "Listen / stop")),
     personal
-      ? h("div", { class: "key" }, h("span", { class: "new" }, "New"), h("span", { class: "learning" }, "Learning"), h("span", { class: "guessable" }, "New, known characters"))
+      ? h("div", { class: "key" }, h("span", { class: "new" }, "New"), h("span", { class: "learning" }, "Learning"), h("span", { class: "guessable" }, "New, known characters"), h("span", { class: "name" }, "Name"))
       : h("section", { class: "notice" },
           h("p", {}, "Nothing is highlighted yet, because this browser doesn't have your word list."),
           h("button", { class: "primary", onclick: () => openWords() }, "Load my words")),
-    h("p", { class: "soft" }, "Tap a word for its meaning. Select a sentence for its translation."),
+    h("p", { class: "soft" }, `${personal ? "" : "Names are underlined. "}Tap a word for its meaning. Select a sentence for its translation.`),
     h("div", { class: "spread" }, h("article", {
       class: pinyin === "none" ? "text" : "text ruby", lang: "zh-CN",
       onclick: (e: Event) => open(e.target),

@@ -19,6 +19,10 @@
   "pinyin": "yìqiān",
   "meaning": "one thousand"
  },
+ "一半": {
+  "pinyin": "yībàn",
+  "meaning": "half"
+ },
  "一定": {
   "pinyin": "yídìng",
   "meaning": "definitely"
@@ -75,9 +79,25 @@
   "pinyin": "xià",
   "meaning": "down; under; to fall (rain, snow)"
  },
+ "下午": {
+  "pinyin": "xiàwǔ",
+  "meaning": "afternoon; p.m."
+ },
+ "下去": {
+  "pinyin": "xiàqu",
+  "meaning": "down (away from the speaker)"
+ },
+ "下来": {
+  "pinyin": "xiàlai",
+  "meaning": "down (towards the speaker)"
+ },
  "下雨": {
   "pinyin": "xiàyǔ",
   "meaning": "to rain"
+ },
+ "下雪": {
+  "pinyin": "xiàxuě",
+  "meaning": "to snow"
  },
  "下面": {
   "pinyin": "xiàmiàn",
@@ -115,6 +135,10 @@
   "pinyin": "wèishénme",
   "meaning": "why?; for what reason?"
  },
+ "九月": {
+  "pinyin": "jiǔyuè",
+  "meaning": "September"
+ },
  "也": {
   "pinyin": "yě",
   "meaning": "also"
@@ -147,9 +171,17 @@
   "pinyin": "èrshí",
   "meaning": "twenty"
  },
+ "二哥": {
+  "pinyin": "èrgē",
+  "meaning": "second eldest brother"
+ },
  "云": {
   "pinyin": "yún",
   "meaning": "cloud"
+ },
+ "五": {
+  "pinyin": "wǔ",
+  "meaning": "five; 5"
  },
  "交给": {
   "pinyin": "jiāogěi",
@@ -190,6 +222,14 @@
  "以前": {
   "pinyin": "yǐqián",
   "meaning": "before; formerly; previous"
+ },
+ "以后": {
+  "pinyin": "yǐhòu",
+  "meaning": "after; later"
+ },
+ "件": {
+  "pinyin": "jiàn",
+  "meaning": "(counting word for clothes, matters)"
  },
  "会": {
   "pinyin": "huì",
@@ -251,6 +291,10 @@
   "pinyin": "xiàng",
   "meaning": "to be like; to look like"
  },
+ "先": {
+  "pinyin": "xiān",
+  "meaning": "first"
+ },
  "先生": {
   "pinyin": "xiānsheng",
   "meaning": "Mr; sir"
@@ -275,6 +319,10 @@
   "pinyin": "dōngtiān",
   "meaning": "winter"
  },
+ "冰": {
+  "pinyin": "bīng",
+  "meaning": "ice"
+ },
  "冷": {
   "pinyin": "lěng",
   "meaning": "cold"
@@ -291,6 +339,10 @@
   "pinyin": "chū",
   "meaning": "to go out; out"
  },
+ "出去": {
+  "pinyin": "chūqù",
+  "meaning": "to go out"
+ },
  "出来": {
   "pinyin": "chūlái",
   "meaning": "to come out; to appear; to arise"
@@ -304,8 +356,8 @@
   "meaning": "don't"
  },
  "别人": {
-  "pinyin": "biéren",
-  "meaning": "other people; others; other person"
+  "pinyin": "biérén",
+  "meaning": "other people"
  },
  "到": {
   "pinyin": "dào",
@@ -327,6 +379,10 @@
   "pinyin": "jiǎn",
   "meaning": "to cut (with scissors)"
  },
+ "动": {
+  "pinyin": "dòng",
+  "meaning": "to move"
+ },
  "动物": {
   "pinyin": "dòngwù",
   "meaning": "animal"
@@ -347,6 +403,22 @@
   "pinyin": "bàn",
   "meaning": "half"
  },
+ "卖": {
+  "pinyin": "mài",
+  "meaning": "to sell"
+ },
+ "危险": {
+  "pinyin": "wēixiǎn",
+  "meaning": "dangerous"
+ },
+ "厕所": {
+  "pinyin": "cèsuǒ",
+  "meaning": "toilet; lavatory"
+ },
+ "原来": {
+  "pinyin": "yuánlái",
+  "meaning": "so (it turns out)"
+ },
  "去": {
   "pinyin": "qù",
   "meaning": "to go; to go to (a place); (of a time etc) last"
@@ -354,6 +426,10 @@
  "又": {
   "pinyin": "yòu",
   "meaning": "(once) again; also; both... and..."
+ },
+ "发光": {
+  "pinyin": "fāguāng",
+  "meaning": "to glow"
  },
  "发抖": {
   "pinyin": "fādǒu",
@@ -378,6 +454,10 @@
  "口袋": {
   "pinyin": "kǒudài",
   "meaning": "pocket; bag; sack"
+ },
+ "句": {
+  "pinyin": "jù",
+  "meaning": "(counting word for sentences)"
  },
  "只": {
   "pinyin": "zhǐ",
@@ -483,6 +563,14 @@
   "pinyin": "gēge",
   "meaning": "older brother"
  },
+ "哪": {
+  "pinyin": "nǎ",
+  "meaning": "which"
+ },
+ "哪儿": {
+  "pinyin": "nǎr",
+  "meaning": "where"
+ },
  "哪里": {
   "pinyin": "nǎlǐ",
   "meaning": "where?; somewhere; anywhere"
@@ -535,6 +623,10 @@
   "pinyin": "huíqu",
   "meaning": "to return; to go back"
  },
+ "回头": {
+  "pinyin": "huítóu",
+  "meaning": "to turn one's head"
+ },
  "回家": {
   "pinyin": "huíjiā",
   "meaning": "to return home"
@@ -575,6 +667,10 @@
   "pinyin": "dìshang",
   "meaning": "on the ground; on the floor"
  },
+ "地图": {
+  "pinyin": "dìtú",
+  "meaning": "map"
+ },
  "地方": {
   "pinyin": "dìfang",
   "meaning": "place; part"
@@ -598,6 +694,14 @@
  "块": {
   "pinyin": "kuài",
   "meaning": "piece"
+ },
+ "城堡": {
+  "pinyin": "chéngbǎo",
+  "meaning": "castle; rook (chess piece)"
+ },
+ "墙": {
+  "pinyin": "qiáng",
+  "meaning": "wall"
  },
  "声": {
   "pinyin": "shēng",
@@ -631,6 +735,10 @@
   "pinyin": "dà",
   "meaning": "big"
  },
+ "大哥": {
+  "pinyin": "dàgē",
+  "meaning": "eldest brother"
+ },
  "大喊": {
   "pinyin": "dàhǎn",
   "meaning": "to shout"
@@ -643,6 +751,14 @@
   "pinyin": "dàjiā",
   "meaning": "everyone"
  },
+ "大山": {
+  "pinyin": "dàshān",
+  "meaning": "big mountain"
+ },
+ "大海": {
+  "pinyin": "dàhǎi",
+  "meaning": "sea; ocean"
+ },
  "大炮": {
   "pinyin": "dàpào",
   "meaning": "cannon"
@@ -650,6 +766,10 @@
  "大雨": {
   "pinyin": "dàyǔ",
   "meaning": "heavy rain"
+ },
+ "大风": {
+  "pinyin": "dàfēng",
+  "meaning": "strong wind"
  },
  "天": {
   "pinyin": "tiān",
@@ -679,6 +799,10 @@
   "pinyin": "qíguài",
   "meaning": "strange"
  },
+ "女孩": {
+  "pinyin": "nǚhái",
+  "meaning": "girl"
+ },
  "女巫": {
   "pinyin": "nǚwū",
   "meaning": "witch"
@@ -695,6 +819,10 @@
   "pinyin": "hǎo",
   "meaning": "good"
  },
+ "好像": {
+  "pinyin": "hǎoxiàng",
+  "meaning": "as if; to seem"
+ },
  "好玩": {
   "pinyin": "hǎowán",
   "meaning": "fun"
@@ -702,6 +830,10 @@
  "好看": {
   "pinyin": "hǎokàn",
   "meaning": "good (book, film); good-looking"
+ },
+ "好笑": {
+  "pinyin": "hǎoxiào",
+  "meaning": "laughable; funny; ridiculous"
  },
  "如果": {
   "pinyin": "rúguǒ",
@@ -711,9 +843,17 @@
   "pinyin": "māma",
   "meaning": "mama; mommy; mother"
  },
+ "姐姐": {
+  "pinyin": "jiějie",
+  "meaning": "older sister"
+ },
  "字": {
   "pinyin": "zì",
   "meaning": "character; written word"
+ },
+ "学校": {
+  "pinyin": "xuéxiào",
+  "meaning": "school"
  },
  "孩子": {
   "pinyin": "háizi",
@@ -722,6 +862,14 @@
  "它": {
   "pinyin": "tā",
   "meaning": "it"
+ },
+ "它们": {
+  "pinyin": "tāmen",
+  "meaning": "they (for inanimate objects)"
+ },
+ "安全": {
+  "pinyin": "ānquán",
+  "meaning": "safe; secure; safety; security"
  },
  "安静": {
   "pinyin": "ānjìng",
@@ -745,7 +893,7 @@
  },
  "家": {
   "pinyin": "jiā",
-  "meaning": "home; family"
+  "meaning": "home; family; (counting word for shops)"
  },
  "家里": {
   "pinyin": "jiālǐ",
@@ -771,6 +919,10 @@
   "pinyin": "xiǎoshēng",
   "meaning": "in a low voice; (speak) in whispers"
  },
+ "小心": {
+  "pinyin": "xiǎoxīn",
+  "meaning": "to be careful; to take care"
+ },
  "少": {
   "pinyin": "shǎo",
   "meaning": "few"
@@ -786,6 +938,10 @@
  "屋子": {
   "pinyin": "wūzi",
   "meaning": "room; small house"
+ },
+ "山": {
+  "pinyin": "shān",
+  "meaning": "mountain"
  },
  "山洞": {
   "pinyin": "shāndòng",
@@ -810,6 +966,10 @@
  "布": {
   "pinyin": "bù",
   "meaning": "cloth"
+ },
+ "希望": {
+  "pinyin": "xīwàng",
+  "meaning": "to hope; a hope; a wish"
  },
  "带": {
   "pinyin": "dài",
@@ -851,6 +1011,10 @@
   "pinyin": "yīnggāi",
   "meaning": "ought to; should; must"
  },
+ "店": {
+  "pinyin": "diàn",
+  "meaning": "shop"
+ },
  "开": {
   "pinyin": "kāi",
   "meaning": "to open"
@@ -866,6 +1030,10 @@
  "开车": {
   "pinyin": "kāichē",
   "meaning": "to drive a car"
+ },
+ "开门": {
+  "pinyin": "kāimén",
+  "meaning": "to open the door"
  },
  "张": {
   "pinyin": "zhāng",
@@ -943,6 +1111,10 @@
   "pinyin": "màn",
   "meaning": "slow"
  },
+ "慢慢": {
+  "pinyin": "mànmàn",
+  "meaning": "slowly"
+ },
  "成": {
   "pinyin": "chéng",
   "meaning": "to become; into"
@@ -983,6 +1155,10 @@
   "pinyin": "cái",
   "meaning": "only; not until"
  },
+ "打": {
+  "pinyin": "dǎ",
+  "meaning": "to hit; (打不开) can't get it open"
+ },
  "打开": {
   "pinyin": "dǎkāi",
   "meaning": "to open; to show (a ticket); to turn on"
@@ -990,6 +1166,14 @@
  "打扮": {
   "pinyin": "dǎban",
   "meaning": "to decorate; to dress; to make up"
+ },
+ "扔": {
+  "pinyin": "rēng",
+  "meaning": "to throw"
+ },
+ "扔掉": {
+  "pinyin": "rēngdiào",
+  "meaning": "to throw away"
  },
  "找": {
   "pinyin": "zhǎo",
@@ -1002,10 +1186,6 @@
  "把": {
   "pinyin": "bǎ",
   "meaning": "(moves the object before the verb); counting word for chairs"
- },
- "抖": {
-  "pinyin": "dǒu",
-  "meaning": "to shake; to tremble"
  },
  "抢": {
   "pinyin": "qiǎng",
@@ -1039,6 +1219,10 @@
   "pinyin": "sāhuǎng",
   "meaning": "to tell lies"
  },
+ "收到": {
+  "pinyin": "shōudào",
+  "meaning": "to receive"
+ },
  "放": {
   "pinyin": "fàng",
   "meaning": "to put"
@@ -1047,6 +1231,10 @@
   "pinyin": "fàngkāi",
   "meaning": "to let go"
  },
+ "教室": {
+  "pinyin": "jiàoshì",
+  "meaning": "classroom"
+ },
  "数": {
   "pinyin": "shǔ",
   "meaning": "to count"
@@ -1054,6 +1242,10 @@
  "数数": {
   "pinyin": "shǔshù",
   "meaning": "to count (numbers)"
+ },
+ "敲": {
+  "pinyin": "qiāo",
+  "meaning": "to knock; to tap"
  },
  "敲门": {
   "pinyin": "qiāomén",
@@ -1179,6 +1371,10 @@
   "pinyin": "péngyou",
   "meaning": "friend"
  },
+ "木头": {
+  "pinyin": "mùtou",
+  "meaning": "wood"
+ },
  "本": {
   "pinyin": "běn",
   "meaning": "(counting word for books)"
@@ -1194,6 +1390,10 @@
  "来": {
   "pinyin": "lái",
   "meaning": "to come"
+ },
+ "杯子": {
+  "pinyin": "bēizi",
+  "meaning": "cup; glass"
  },
  "极了": {
   "pinyin": "jíle",
@@ -1239,6 +1439,10 @@
   "pinyin": "gē",
   "meaning": "song; to sing"
  },
+ "歌声": {
+  "pinyin": "gēshēng",
+  "meaning": "singing voice; fig. original voice of a poet"
+ },
  "步": {
   "pinyin": "bù",
   "meaning": "step"
@@ -1255,6 +1459,10 @@
   "pinyin": "měitiān",
   "meaning": "every day"
  },
+ "比": {
+  "pinyin": "bǐ",
+  "meaning": "than; compared with"
+ },
  "毯子": {
   "pinyin": "tǎnzi",
   "meaning": "blanket"
@@ -1262,6 +1470,10 @@
  "水": {
   "pinyin": "shuǐ",
   "meaning": "water"
+ },
+ "水果": {
+  "pinyin": "shuǐguǒ",
+  "meaning": "fruit"
  },
  "没": {
   "pinyin": "méi",
@@ -1307,6 +1519,10 @@
   "pinyin": "wēnróu",
   "meaning": "gentle and soft; tender; sweet (commonly used to describe a girl or woman)"
  },
+ "滴": {
+  "pinyin": "dī",
+  "meaning": "drop (of liquid)"
+ },
  "漂亮": {
   "pinyin": "piàoliang",
   "meaning": "beautiful"
@@ -1318,6 +1534,10 @@
  "火": {
   "pinyin": "huǒ",
   "meaning": "fire"
+ },
+ "火车": {
+  "pinyin": "huǒchē",
+  "meaning": "train"
  },
  "灯": {
   "pinyin": "dēng",
@@ -1334,6 +1554,18 @@
  "熊": {
   "pinyin": "xióng",
   "meaning": "bear"
+ },
+ "熟悉": {
+  "pinyin": "shúxī",
+  "meaning": "familiar with"
+ },
+ "爱": {
+  "pinyin": "ài",
+  "meaning": "to love"
+ },
+ "爷爷": {
+  "pinyin": "yéye",
+  "meaning": "grandfather"
  },
  "爸爸": {
   "pinyin": "bàba",
@@ -1375,13 +1607,29 @@
   "pinyin": "yòng",
   "meaning": "to use; with"
  },
+ "男孩": {
+  "pinyin": "nánhái",
+  "meaning": "boy"
+ },
+ "白": {
+  "pinyin": "bái",
+  "meaning": "white"
+ },
  "的": {
   "pinyin": "de",
   "meaning": "('s; links a description to a noun)"
  },
+ "盒子": {
+  "pinyin": "hézi",
+  "meaning": "box"
+ },
  "看": {
   "pinyin": "kàn",
   "meaning": "to look; to see"
+ },
+ "看看": {
+  "pinyin": "kànkan",
+  "meaning": "to have a look"
  },
  "看见": {
   "pinyin": "kànjiàn",
@@ -1411,6 +1659,10 @@
   "pinyin": "shuì",
   "meaning": "to sleep; to lie down"
  },
+ "睡衣": {
+  "pinyin": "shuìyī",
+  "meaning": "pyjamas"
+ },
  "睡觉": {
   "pinyin": "shuìjiào",
   "meaning": "to go to bed; to sleep"
@@ -1427,6 +1679,10 @@
   "pinyin": "pèng",
   "meaning": "to touch; to bump"
  },
+ "礼物": {
+  "pinyin": "lǐwù",
+  "meaning": "gift; present"
+ },
  "票": {
   "pinyin": "piào",
   "meaning": "ticket"
@@ -1434,6 +1690,10 @@
  "种": {
   "pinyin": "zhǒng",
   "meaning": "kind; type"
+ },
+ "秒": {
+  "pinyin": "miǎo",
+  "meaning": "second (of time)"
  },
  "空": {
   "pinyin": "kōng",
@@ -1446,6 +1706,10 @@
  "突然": {
   "pinyin": "tūrán",
   "meaning": "suddenly"
+ },
+ "窗户": {
+  "pinyin": "chuānghu",
+  "meaning": "window"
  },
  "站": {
   "pinyin": "zhàn",
@@ -1495,6 +1759,10 @@
   "pinyin": "jǐnzhāng",
   "meaning": "nervous"
  },
+ "累": {
+  "pinyin": "lèi",
+  "meaning": "tired"
+ },
  "红": {
   "pinyin": "hóng",
   "meaning": "red"
@@ -1526,6 +1794,18 @@
  "羊": {
   "pinyin": "yáng",
   "meaning": "sheep; goat"
+ },
+ "老人": {
+  "pinyin": "lǎorén",
+  "meaning": "old man or woman; the elderly; one's aged parents or grandparents"
+ },
+ "老师": {
+  "pinyin": "lǎoshī",
+  "meaning": "teacher"
+ },
+ "老鼠": {
+  "pinyin": "lǎoshǔ",
+  "meaning": "rat; mouse"
  },
  "聊": {
   "pinyin": "liáo",
@@ -1599,9 +1879,17 @@
   "pinyin": "lán",
   "meaning": "blue"
  },
+ "虫子": {
+  "pinyin": "chóngzi",
+  "meaning": "bug; insect"
+ },
  "蛋糕": {
   "pinyin": "dàngāo",
   "meaning": "cake"
+ },
+ "街": {
+  "pinyin": "jiē",
+  "meaning": "street"
  },
  "衣服": {
   "pinyin": "yīfu",
@@ -1634,6 +1922,10 @@
  "让": {
   "pinyin": "ràng",
   "meaning": "to let; to make (someone do)"
+ },
+ "记得": {
+  "pinyin": "jìde",
+  "meaning": "to remember"
  },
  "话": {
   "pinyin": "huà",
@@ -1698,6 +1990,10 @@
  "路灯": {
   "pinyin": "lùdēng",
   "meaning": "street lamp; street light"
+ },
+ "跳": {
+  "pinyin": "tiào",
+  "meaning": "to jump; to dance"
  },
  "跳舞": {
   "pinyin": "tiàowǔ",
@@ -1791,9 +2087,17 @@
   "pinyin": "nà",
   "meaning": "that; in that case"
  },
+ "那个": {
+  "pinyin": "nàge",
+  "meaning": "that one"
+ },
  "那么": {
   "pinyin": "nàme",
   "meaning": "like that; in that way; or so"
+ },
+ "那些": {
+  "pinyin": "nàxiē",
+  "meaning": "those"
  },
  "那天": {
   "pinyin": "nàtiān",
@@ -1839,6 +2143,10 @@
   "pinyin": "ménkǒu",
   "meaning": "doorway; gate"
  },
+ "闭": {
+  "pinyin": "bì",
+  "meaning": "to close"
+ },
  "问": {
   "pinyin": "wèn",
   "meaning": "to ask"
@@ -1871,6 +2179,14 @@
   "pinyin": "xuě",
   "meaning": "snow"
  },
+ "雪人": {
+  "pinyin": "xuěrén",
+  "meaning": "snowman"
+ },
+ "面": {
+  "pinyin": "miàn",
+  "meaning": "(counting word for flat things: walls)"
+ },
  "页": {
   "pinyin": "yè",
   "meaning": "page"
@@ -1891,6 +2207,10 @@
   "pinyin": "shǒu",
   "meaning": "(counting word for songs)"
  },
+ "马上": {
+  "pinyin": "mǎshàng",
+  "meaning": "at once; right away; immediately"
+ },
  "高": {
   "pinyin": "gāo",
   "meaning": "tall; high"
@@ -1902,6 +2222,10 @@
  "魔法": {
   "pinyin": "mófǎ",
   "meaning": "magic"
+ },
+ "鱼": {
+  "pinyin": "yú",
+  "meaning": "fish"
  },
  "鸟": {
   "pinyin": "niǎo",

@@ -2,11 +2,15 @@
 title: 楼梯下面的男孩
 english: The Boy Under the Stairs
 world: Harry Potter
-summary: Nobody ever writes to Harry. Then a letter arrives, and his uncle is afraid of it.
+summary: Nobody ever writes to Harry. Then a letter arrives, and later he finds all the ones that never did.
 name: 哈利|Hālì|Harry
 name: 海格|Hǎigé|Hagrid
 name: 达力|Dálì|Dudley, Harry's cousin
+name: 罗恩|Luó'ēn|Ron
+name: 赫敏|Hèmǐn|Hermione
+name: 海德薇|Hǎidéwēi|Hedwig, an owl
 ---
+# 楼梯下面的男孩 | The Boy Under the Stairs
 哈利 没有 爸爸 妈妈 。 他 住 在 阿姨 家里 ， 可是 他 没有 自己 的 屋子 。 他 的 床 在 楼梯 下面 。 楼梯 下面 很 小 ， 也 很 黑 。 每天 早上 ， 达力 都 在 楼梯 上 跑 ， 哈利 的 头发 上 都 是 土 。
 > Harry has no mum or dad. | He lives at his aunt's house, but he doesn't have his own room. | His bed is under the stairs. | It is small under the stairs, and dark. | Every morning Dudley runs on the stairs, and dirt gets all over Harry's hair.
 达力 有 很多 玩具 ， 哈利 什么 都 没有 。 但是 ， 哈利 身边 常常 发生 奇怪 的 事情 。 有 一 次 ， 阿姨 觉得 他 的 头发 太 长 ， 就 都 剪 了 。 第二天 早上 ， 他 的 头发 又 回来 了 ！
@@ -23,7 +27,7 @@ name: 达力|Dálì|Dudley, Harry's cousin
 > Before he could open the letter, his uncle snatched it away. | His uncle took one look, and his face changed.
 “ 这 是 我 的 信 ！ ” 哈利 说 。
 > "That's my letter!" said Harry.
-“ 没有 人 会 给 你 写 信 ， ” 叔叔 说 。 可是 他 的 手 在 抖 。 哈利 明白 了 ： 叔叔 很 害怕 。
+“ 没有 人 会 给 你 写 信 ， ” 叔叔 说 。 可是 他 的 手 在 发抖 。 哈利 明白 了 ： 叔叔 很 害怕 。
 > "Nobody would write to you," said his uncle. | But his hand was shaking. | Harry understood: his uncle was afraid.
 第二天 ， 来 了 三 封 信 。 第三天 ， 来 了 十二 封 。 一 只 猫头鹰 坐 在 车 上 ， 一直 看 着 他们 家 。 到 了 星期天 ， 外面 都 是 猫头鹰 ， 家里 到处 都 是 信 。
 > The next day, three letters came. | On the third day, twelve came. | An owl sat on the car, watching their house the whole time. | By Sunday, there were owls all over outside and letters everywhere in the house.
@@ -49,3 +53,206 @@ name: 达力|Dálì|Dudley, Harry's cousin
 > Hagrid laughed. | "Just Harry? | Then tell me: when you were scared, or angry, did nothing strange ever happen around you?"
 哈利 想到 了 自己 的 头发 。 他 笑 了 ， 然后 打开 了 信 。
 > Harry thought of his hair. | He smiled, and then he opened the letter.
+# 看不见的街 | The Street Nobody Sees
+第二天 早上 ， 海格 带 哈利 去 买 东西 。 他们 走 了 很 长 时间 ， 最后 停 在 一 面 旧 墙 前面 。
+> The next morning, Hagrid took Harry shopping. | They walked for a long time, and finally stopped in front of an old wall.
+“ 这里 什么 都 没有 ， ” 哈利 说 。
+> "There's nothing here," said Harry.
+“ 别人 都 这么 说 ， ” 海格 笑 着 说 。 他 敲 了 敲 墙 。 “ 早上 好 ！ 请 开门 ！ ”
+> "That's what everyone else says," said Hagrid, smiling. | He knocked on the wall. | "Good morning! | Open up, please!"
+墙 慢慢 地 打开 了 。 后面 是 一 条 很 长 的 街 。 街 上 都 是 人 ， 他们 的 帽子 又 高 又 奇怪 。 有 一 家 店 卖 会 唱歌 的 帽子 。 有 一 家 店 卖 会 跑 的 椅子 。
+> The wall slowly opened. | Behind it was a very long street. | The street was full of people, and their hats were tall and strange. | One shop sold hats that could sing. | Another shop sold chairs that could run.
+哈利 不 知道 应该 看 哪里 。 他 希望 自己 有 十 只 眼睛 。
+> Harry didn't know where to look. | He wished he had ten eyes.
+“ 你 的 生日 礼物 我 还 没有 买 ， ” 海格 说 。 “ 你 想 要 什么 ？ ”
+> "I haven't bought your birthday present yet," said Hagrid. | "What would you like?"
+哈利 想 了 很 长 时间 。 从来 没有 人 问 过 他 这个 问题 。
+> Harry thought for a long time. | Nobody had ever asked him this question.
+他们 走 进 一 家 很 黑 的 店 。 店 里 都 是 猫头鹰 ： 大 的 ， 小 的 ， 黑 的 ， 白 的 。 它们 飞 来 飞 去 ， 声音 很 大 。
+> They walked into a very dark shop. | The shop was full of owls: big ones, small ones, black ones, white ones. | They flew back and forth and were very noisy.
+只 有 一 只 猫头鹰 没有 飞 。 她 是 白 色 的 ， 坐 在 店 里 的 楼梯 下面 。
+> Only one owl wasn't flying. | She was white, and she was sitting under the stairs in the shop.
+“ 她 怎么 了 ？ ” 哈利 问 。
+> "What's the matter with her?" asked Harry.
+“ 她 害怕 飞 ， ” 店 里 的 老人 说 。 “ 没有 人 要 她 。 一 只 不 会 飞 的 猫头鹰 有 什么 用 ？ 你 看看 别 的 吧 。 ”
+> "She's afraid of flying," said the old man in the shop. | "Nobody wants her. | What use is an owl that can't fly? | Have a look at the others."
+哈利 坐 在 地上 ， 看 着 楼梯 下面 的 猫头鹰 。 猫头鹰 也 看 着 他 。
+> Harry sat on the floor and looked at the owl under the stairs. | The owl looked at him too.
+“ 你好 ， ” 他 小声 说 。 “ 我 也 住 在 楼梯 下面 。 ”
+> "Hello," he said quietly. | "I live under the stairs too."
+猫头鹰 想 了 想 。 然后 她 走 了 三 步 ， 坐 在 了 哈利 的 脚 上 。
+> The owl thought about it. | Then she took three steps and sat down on Harry's foot.
+“ 我 要 她 ， ” 哈利 说 。
+> "I want her," said Harry.
+老人 看 了 看 海格 。 海格 的 眼睛 红 了 。 “ 没事 ， ” 他 说 ， “ 店 里 的 土 太 多 了 。 ”
+> The old man looked at Hagrid. | Hagrid's eyes had gone red. | "It's nothing," he said, "it's just dusty in here."
+“ 她 叫 什么 名字 ？ ” 海格 问 。
+> "What's her name?" asked Hagrid.
+“ 海德薇 ， ” 哈利 说 。 他 不 知道 这个 名字 是 从 哪里 来 的 。 可是 猫头鹰 点 了 点 头 。
+> "Hedwig," said Harry. | He didn't know where the name had come from. | But the owl nodded.
+那天 晚上 ， 哈利 睡 不 着|zháo 。 他 问 海格 ： “ 如果 我 不 会 魔法 ， 怎么办 ？ 如果 你们 找 错 了 人 ， 怎么办 ？ ”
+> That night, Harry couldn't sleep. | He asked Hagrid, "What if I can't do magic? | What if you've got the wrong person?"
+“ 信 上 写 着 你 的 名字 ， ” 海格 说 。 “ 还 写 着 ‘ 楼梯 下面 ’ 。 哈利 ， 猫头鹰 从来 不 会 找 错 人 。 ”
+> "Your name was on the letter," said Hagrid. | "And it said 'Under the Stairs'. | Harry, owls never find the wrong person."
+# 火车上的朋友 | A Friend on the Train
+九月 ， 哈利 一 个 人 坐 上 了 火车 。 这 是 去 魔法 学校 的 火车 。 海德薇 坐 在 他 的 头 上 ， 因为 她 不 想 飞 。
+> In September, Harry got on a train by himself. | It was the train to the school of magic. | Hedwig sat on his head, because she didn't want to fly.
+“ 这里 有 人 吗 ？ ” 一 个 男孩 问 。 他 的 头发 很 红 ， 衣服 很 旧 。
+> "Is anyone sitting here?" asked a boy. | His hair was very red, and his clothes were very old.
+“ 没有 。 坐 吧 。 ”
+> "No. | Sit down."
+“ 我 叫 罗恩 ， ” 男孩 说 。 “ 你 的 头 上 有 一 只 猫头鹰 。 ”
+> "My name is Ron," said the boy. | "There's an owl on your head."
+“ 我 知道 。 她 害怕 飞 。 ”
+> "I know. | She's afraid of flying."
+罗恩 没有 笑 。 “ 我 怕 虫子 ， ” 他 说 。 “ 没关系 。 大家 都 有 害怕 的 东西 。 ”
+> Ron didn't laugh. | "I'm afraid of bugs," he said. | "It doesn't matter. | Everyone has something they're afraid of."
+哈利 很 喜欢 他 。
+> Harry liked him a lot.
+罗恩 有 五 个 哥哥 。 “ 我 的 衣服 是 大哥 的 ， 我 的 书 是 二哥 的 ， ” 他 说 。 “ 我 从来 没有 新 东西 。 ”
+> Ron had five big brothers. | "My clothes are my eldest brother's, and my books are my second brother's," he said. | "I never have anything new."
+“ 我 的 衣服 是 达力 的 ， ” 哈利 说 。 “ 他 比 我 大 很多 。 你 看 ， 这 件 衣服 里 可以 住 两 个 我 。 ”
+> "My clothes are Dudley's," said Harry. | "He's much bigger than me. | Look, two of me could live inside this."
+他们 两 个 都 笑 了 。 哈利 拿 出 海格 给 他 的 蛋糕 ， 给 了 罗恩 一半 。 从来 没有 人 跟 他 一起 吃 过 蛋糕 。
+> They both laughed. | Harry took out the cake Hagrid had given him, and gave Ron half. | He had never shared a cake with anyone before.
+突然 ， 门 开 了 。 一 个 女孩 走 进来 ， 手 里 拿 着 四 本 书 。
+> Suddenly the door opened. | A girl walked in, carrying four books.
+“ 你们 会 魔法 吗 ？ ” 她 很 快 地 问 。 “ 我 已经 看 完 了 所有 的 书 。 我 叫 赫敏 。 你 的 头 上 有 一 只 猫头鹰 。 ”
+> "Can you do magic?" she asked very quickly. | "I've already finished all the books. | My name is Hermione. | There's an owl on your head."
+“ 我们 知道 ， ” 哈利 和 罗恩 一起 说 。
+> "We know," said Harry and Ron together.
+赫敏 坐 下 了 。 没有 人 请 她 坐 。 她 看 着 自己 的 书 ， 小声 说 ： “ 别 的 地方 都 有 人 了 。 他们 说 我 的 话 太 多 。 ”
+> Hermione sat down. | Nobody had invited her to sit. | She looked at her books and said quietly, "Everywhere else is taken. | They said I talk too much."
+哈利 看 了 看 罗恩 。 罗恩 看 了 看 蛋糕 。
+> Harry looked at Ron. | Ron looked at the cake.
+“ 你 要 吃 蛋糕 吗 ？ ” 哈利 问 。
+> "Would you like some cake?" asked Harry.
+外面 的 天 黑 了 。 火车 走 过 森林 ， 走 过 大山 。 然后 ， 他们 看见 了 一 个 很 大 很 大 的 城堡 。 城堡 里 有 一千 个 灯 。
+> It got dark outside. | The train went past forests and past mountains. | Then they saw a very, very big castle. | There were a thousand lights in the castle.
+“ 我们 要 住 在 那里 吗 ？ ” 哈利 问 。
+> "Are we going to live there?" asked Harry.
+“ 对 ， ” 赫敏 说 。 “ 我 在 书 里 看 过 。 里面 有 一百 多 个 楼梯 。 ”
+> "Yes," said Hermione. | "I read about it in a book. | There are more than a hundred staircases inside."
+哈利 笑 了 。 “ 楼梯 我 很 熟悉 ， ” 他 说 。
+> Harry smiled. | "I'm very familiar with stairs," he said.
+# 会走路的楼梯 | The Stairs That Walk
+学校 里 的 楼梯 跟 家里 的 楼梯 不 一样 。 它们 会 走路 。 早上 ， 一 个 楼梯 去 教室 。 下午 ， 它 去 厕所 。
+> The stairs at school were not like the stairs at home. | They could walk. | In the morning, a staircase went to the classroom. | In the afternoon, it went to the toilets.
+第一 个 星期 ， 大家 都 找 不 到 路 。 罗恩 走 进 了 老师 的 屋子 ， 老师 在 洗澡 。 赫敏 很 生气 ， 因为 书 上 的 地图 都 是 错 的 。
+> In the first week, nobody could find their way. | Ron walked into a teacher's room, and the teacher was taking a bath. | Hermione was very angry, because the maps in the books were all wrong.
+只 有 哈利 从来 不 走 错 。
+> Only Harry never went the wrong way.
+“ 你 怎么 知道 走 哪 个 楼梯 ？ ” 赫敏 问 。
+> "How do you know which stairs to take?" asked Hermione.
+“ 我 听 ， ” 哈利 说 。 “ 我 在 楼梯 下面 住 了 十 年 。 我 知道 楼梯 的 声音 。 这个 楼梯 很 高兴 ， 它 要 去 外面 。 那个 楼梯 很 累 ， 它 想 睡觉 。 ”
+> "I listen," said Harry. | "I lived under the stairs for ten years. | I know the sounds stairs make. | This staircase is happy; it wants to go outside. | That staircase is tired; it wants to sleep."
+“ 书 上 没有 这个 ， ” 赫敏 说 。 她 马上 写 了 下来 。
+> "That isn't in the books," said Hermione. | She wrote it down at once.
+可是 ， 哈利 的 魔法 不 太 好 。 老师 让 大家 把 一 个 杯子 变 成 一 只 鸟 。 赫敏 的 鸟 很 漂亮 。 罗恩 的 鸟 没有 头 。 哈利 的 杯子 还是 杯子 。
+> But Harry's magic wasn't very good. | The teacher had everyone turn a cup into a bird. | Hermione's bird was beautiful. | Ron's bird had no head. | Harry's cup was still a cup.
+“ 他 就 是 那个 哈利 ？ ” 有人 在 后面 小声 说 。 “ 他 什么 都 不 会 。 ”
+> "So that's the famous Harry?" someone whispered behind him. | "He can't do anything."
+那天 晚上 ， 哈利 一 个 人 坐 在 楼梯 上 。 海德薇 坐 在 他 的 身边 。
+> That night, Harry sat on the stairs by himself. | Hedwig sat beside him.
+“ 我 不 会 魔法 ， 你 不 会 飞 ， ” 他 对 她 说 。 “ 可能 猫头鹰 真的 找 错 人 了 。 ”
+> "I can't do magic, and you can't fly," he said to her. | "Maybe the owls really did find the wrong person."
+突然 ， 楼梯 开始 走 了 。 它 走 得 很 慢 ， 很 安静 ， 好像 不 想 让 别人 听见 。 它 往 下 走 ， 再 往 下 走 。 哈利 从来 没有 来 过 这里 。
+> Suddenly the stairs began to walk. | They moved slowly and quietly, as if they didn't want anyone to hear. | They went down, and further down. | Harry had never been here before.
+最后 ， 楼梯 停 了 。 这里 很 黑 ， 很 冷 。 哈利 听 了 听 。 楼梯 的 声音 很 奇怪 。 它 不 累 ， 也 不 高兴 。 它 想 告诉 他 一 件 事情 。
+> At last the stairs stopped. | It was dark here, and cold. | Harry listened. | The stairs made a strange sound. | They weren't tired, and they weren't happy. | They wanted to tell him something.
+“ 下面 有 什么 ？ ” 哈利 问 。
+> "What's down there?" asked Harry.
+他 看 了 看 楼梯 下面 。 那里 有 一 个 很 小 的 门 。
+> He looked under the stairs. | There was a very small door.
+门 上 写 着 ： “ 楼梯 下面 ， 哈利 先生 。 ”
+> On the door was written: "Mr Harry, Under the Stairs."
+# 没有人收到的信 | The Letters Nobody Got
+哈利 没有 一 个 人 打开 那个 门 。 他 跑 回去 找 罗恩 和 赫敏 。
+> Harry didn't open the door alone. | He ran back to find Ron and Hermione.
+“ 现在 是 晚上 十二 点 ， ” 罗恩 说 。 “ 里面 有 虫子 吗 ？ ”
+> "It's twelve o'clock at night," said Ron. | "Are there bugs in there?"
+“ 书 上 说 ， 晚上 不 能 出去 ， ” 赫敏 说 。 然后 她 穿 上 了 衣服 。 “ 快 走 吧 。 ”
+> "The book says we can't go out at night," said Hermione. | Then she put on her clothes. | "Come on, quick."
+他们 三 个 人 站 在 小 门 前面 。 哈利 的 手 在 发抖 。 他 敲 了 敲门 ， 门 就 自己 开 了 。
+> The three of them stood in front of the little door. | Harry's hand was trembling. | He knocked, and the door opened by itself.
+里面 都 是 信 。 桌子 上 ， 椅子 上 ， 地上 ， 到处 都 是 信 。 有的 信 很 新 ， 有的 信 已经 很 旧 了 。
+> Inside, it was full of letters. | On the table, on the chairs, on the floor, there were letters everywhere. | Some letters were new, and some were already very old.
+墙 上 写 着 一 句 话 。 赫敏 读 了 出来 ： “ 没有 人 收到 的 信 ， 都 会 回到 这里 。 ”
+> There was a sentence written on the wall. | Hermione read it out: "Every letter that nobody receives comes back here."
+“ 哈利 ， 你 看 ！ ” 罗恩 拿 起 一 封 信 。 “ 这 是 你 的 名字 。 这 封 也 是 。 这 封 也 是 ！ ”
+> "Harry, look!" Ron picked up a letter. | "This is your name. | So is this one. | And this one!"
+那 是 叔叔 抢 走 的 信 。 所有 的 信 都 在 这里 。
+> They were the letters his uncle had snatched away. | All of them were here.
+可是 ， 海德薇 没有 看 那些 信 。 她 走 到 一 个 小 桌子 下面 ， 拉 出 了 一 封 很 旧 很 旧 的 信 。
+> But Hedwig wasn't looking at those letters. | She walked under a little table and pulled out a very, very old letter.
+信 上 写 着 ： “ 给 哈利 。 等 他 长 大 以后 ， 请 给 他 看 。 ”
+> On the letter was written: "For Harry. | When he has grown up, please show him this."
+“ 这 是 谁 写 的 ？ ” 罗恩 小声 问 。
+> "Who wrote it?" asked Ron quietly.
+哈利 打开 信 。 他 看 了 第一 句 话 ， 就 坐 在 了 地上 。
+> Harry opened the letter. | He read the first sentence and sat down on the floor.
+“ 哈利 ： 你 今天 一 岁 了 。 你 爸爸 做 了 一 个 蛋糕 ， 可是 他 坐 在 了 蛋糕 上 。 ”
+> "Harry: Today you are one year old. | Your dad made a cake, but he sat on it."
+“ 你 的 头发 很 乱 。 我 剪 了 ， 第二天 它 又 回来 了 。 你 爸爸 笑 了 一 天 。 他 说 ， 这 是 你 的 第一 个 魔法 。 ”
+> "Your hair is very messy. | I cut it, and the next day it was back. | Your dad laughed all day. | He said it was your first magic."
+“ 如果 有 一 天 ， 你 觉得 自己 什么 都 不 会 ， 请 你 记得 ： 你 不用 做 什么 ， 我们 已经 很 爱 你 了 。 妈妈 。 ”
+> "If one day you feel that you can't do anything, please remember: you don't have to do anything; we already love you very much. | Mum."
+哈利 看 了 一 次 ， 又 看 了 一 次 。 屋子 里 很 安静 。 赫敏 在 哭 。 罗恩 说 他 没有 哭 ， 是 土 太 多 了 。
+> Harry read it once, and then again. | The room was very quiet. | Hermione was crying. | Ron said he wasn't crying, it was just dusty.
+“ 妈妈 把 信 给 了 阿姨 ， ” 哈利 最后 说 。 “ 阿姨 没有 告诉 我 。 她 从来 没有 告诉 我 。 ”
+> "My mum gave the letter to my aunt," Harry said at last. | "My aunt didn't tell me. | She never told me."
+“ 你 生气 吗 ？ ” 赫敏 问 。
+> "Are you angry?" asked Hermione.
+哈利 想 了 很 长 时间 。 “ 对 ， ” 他 说 。 “ 可是 我 也 很 高兴 。 原来 我 的 头发 一直 都 会 魔法 。 ”
+> Harry thought for a long time. | "Yes," he said. | "But I'm happy too. | So my hair could do magic all along."
+# 第一次飞 | The First Flight
+冬天 来 了 。 学校 外面 都 是 雪 。 圣诞节 以前 ， 大家 都 在 写 信 回家 。
+> Winter came. | There was snow everywhere outside the school. | Before Christmas, everyone was writing letters home.
+哈利 也 想 写 一 封 信 。 他 坐 在 楼梯 上 ， 想 了 三 天 。
+> Harry wanted to write a letter too. | He sat on the stairs and thought for three days.
+“ 你 要 写 给 谁 ？ ” 罗恩 问 。
+> "Who are you writing to?" asked Ron.
+“ 给 我 阿姨 。 ”
+> "To my aunt."
+“ 那个 让 你 住 在 楼梯 下面 的 阿姨 ？ ” 罗恩 大喊 。 “ 为什么 ？ ”
+> "The aunt who made you live under the stairs?" shouted Ron. | "Why?"
+“ 妈妈 的 信 很 旧 ， 可是 很 干净 ， ” 哈利 说 。 “ 阿姨 没有 给 我 ， 可是 她 也 没有 扔掉 。 十 年 ， 她 都 没有 扔掉 。 我 想 知道 为什么 。 ”
+> "Mum's letter was very old, but very clean," said Harry. | "My aunt didn't give it to me, but she didn't throw it away either. | For ten years, she didn't throw it away. | I want to know why."
+他 的 信 很 短 ： “ 阿姨 ， 我 看 了 妈妈 的 信 。 我 在 学校 很 好 。 我 有 朋友 了 。 圣诞节 快乐 。 哈利 。 ”
+> His letter was short: "Aunt, I have read Mum's letter. | I'm doing well at school. | I have friends now. | Merry Christmas. | Harry."
+他 站 在 最 高 的 楼梯 上 ， 等 学校 的 猫头鹰 来 拿 信 。 突然 ， 大风 来 了 。 信 从 他 的 手 里 飞 走 了 ！
+> He stood on the highest stairs, waiting for the school owl to come and take the letter. | Suddenly a strong wind blew. | The letter flew out of his hand!
+“ 不 ！ ” 哈利 大喊 。
+> "No!" shouted Harry.
+信 掉 了 下去 。 下面 很 远 很 远 的 地方 ， 有 火 。
+> The letter fell. | Far, far below, there was a fire.
+海德薇 看 了 看 信 ， 看 了 看 哈利 。 她 在 发抖 。 她 闭 上 眼睛 ， 从 楼梯 上 跳 了 下去 。
+> Hedwig looked at the letter, and looked at Harry. | She was trembling. | She closed her eyes and jumped off the stairs.
+“ 海德薇 ！ ”
+> "Hedwig!"
+一 秒 。 两 秒 。 然后 ， 一 只 白 色 的 猫头鹰 飞 了 起来 。 她 飞 得 不 好 ， 飞 得 很 乱 ， 可是 她 在 飞 。 她 的 嘴里 有 一 封 信 。
+> One second. | Two seconds. | Then a white owl flew up. | She flew badly, all over the place, but she was flying. | There was a letter in her mouth.
+“ 她 会 飞 了 ！ ” 罗恩 大喊 。 大家 都 从 教室 里 跑 出来 看 。 所有 的 楼梯 都 停 了 。 它们 也 想 看 。
+> "She can fly!" shouted Ron. | Everyone ran out of the classrooms to look. | All the stairs stopped. | They wanted to see, too.
+海德薇 没有 把 信 给 哈利 。 她 看 了 他 一眼 ， 然后 飞 出 窗户 ， 飞 进 了 雪 里 。
+> Hedwig didn't give the letter back to Harry. | She glanced at him, and then flew out of the window and into the snow.
+“ 她 去 哪儿 ？ ” 赫敏 问 。
+> "Where is she going?" asked Hermione.
+“ 去 我 阿姨 家 ， ” 哈利 说 。 “ 猫头鹰 从来 不 会 找 错 人 。 ”
+> "To my aunt's house," said Harry. | "Owls never find the wrong person."
+他 等 了 一 天 ， 两 天 ， 三 天 。 圣诞节 早上 ， 有 一 个 声音 在 敲 窗户 。 海德薇 回来 了 ！ 她 很 累 ， 可是 很 高兴 。 她 带来 了 一 封 信 。
+> He waited one day, two days, three days. | On Christmas morning, something was tapping at the window. | Hedwig was back! | She was tired, but very happy. | She had brought a letter.
+信 上 没有 “ 哈利 你好 ” ， 也 没有 “ 圣诞节 快乐 ” 。 阿姨 只 写 了 两 句 话 。
+> The letter had no "Dear Harry" and no "Merry Christmas". | His aunt had written only two sentences.
+“ 你 的 头发 跟 你 爸爸 的 一样 乱 。 可是 你 的 眼睛 像 你 妈妈 。 ”
+> "Your hair is as messy as your dad's. | But your eyes are like your mum's."
+哈利 看 着 这 封 信 ， 看 了 很 长 时间 。 然后 他 把 它 跟 妈妈 的 信 放 在一起 。
+> Harry looked at the letter for a long time. | Then he put it together with his mum's letter.
+“ 快 来 ！ ” 罗恩 在 下面 大喊 。 “ 海格 带来 了 一 个 蛋糕 ！ ”
+> "Come quickly!" shouted Ron from below. | "Hagrid's brought a cake!"
+“ 他 坐 在 上面 了 吗 ？ ” 哈利 问 。
+> "Did he sit on it?" asked Harry.
+“ 坐 了 ！ ”
+> "Yes!"
+哈利 笑 着 跑 下 楼梯 。 海德薇 飞 在 他 的 头 上 。
+> Harry ran down the stairs, laughing. | Hedwig flew above his head.

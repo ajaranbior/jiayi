@@ -45,6 +45,7 @@ select { font: inherit; color: inherit; background: var(--surface); border: 1px 
 .new { background: var(--new); }
 .learning { background: var(--learning); }
 .guessable { background: var(--guess); text-decoration: underline dotted var(--guess-line); text-underline-offset: .28em; text-decoration-thickness: 2px; }
+.name { text-decoration: underline solid var(--soft); text-underline-offset: .28em; text-decoration-thickness: 1.5px; }
 rt { font: .5em system-ui, sans-serif; color: var(--soft); }
 .list { list-style: none; padding: 0; margin: 0; }
 .list button { display: grid; grid-template-columns: 5.5rem 1fr; gap: .1rem 1rem; align-items: baseline; width: 100%; text-align: left; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: none; padding: .6rem 0; }

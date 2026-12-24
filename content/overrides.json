@@ -241,7 +241,7 @@
  ],
  "家": [
   "jiā",
-  "home; family"
+  "home; family; (counting word for shops)"
  ],
  "对": [
   "duì",
@@ -1138,5 +1138,241 @@
  "跳舞": [
   "tiàowǔ",
   "to dance"
+ ],
+ "开门": [
+  "kāimén",
+  "to open the door"
+ ],
+ "看看": [
+  "kànkan",
+  "to have a look"
+ ],
+ "九月": [
+  "jiǔyuè",
+  "September"
+ ],
+ "男孩": [
+  "nánhái",
+  "boy"
+ ],
+ "女孩": [
+  "nǚhái",
+  "girl"
+ ],
+ "大哥": [
+  "dàgē",
+  "eldest brother"
+ ],
+ "二哥": [
+  "èrgē",
+  "second eldest brother"
+ ],
+ "大山": [
+  "dàshān",
+  "big mountain"
+ ],
+ "那个": [
+  "nàge",
+  "that one"
+ ],
+ "扔掉": [
+  "rēngdiào",
+  "to throw away"
+ ],
+ "大风": [
+  "dàfēng",
+  "strong wind"
+ ],
+ "睡衣": [
+  "shuìyī",
+  "pyjamas"
+ ],
+ "雪人": [
+  "xuěrén",
+  "snowman"
+ ],
+ "墙": [
+  "qiáng",
+  "wall"
+ ],
+ "街": [
+  "jiē",
+  "street"
+ ],
+ "敲": [
+  "qiāo",
+  "to knock; to tap"
+ ],
+ "店": [
+  "diàn",
+  "shop"
+ ],
+ "白": [
+  "bái",
+  "white"
+ ],
+ "冰": [
+  "bīng",
+  "ice"
+ ],
+ "动": [
+  "dòng",
+  "to move"
+ ],
+ "山": [
+  "shān",
+  "mountain"
+ ],
+ "滴": [
+  "dī",
+  "drop (of liquid)"
+ ],
+ "狼": [
+  "láng",
+  "wolf"
+ ],
+ "秒": [
+  "miǎo",
+  "second (of time)"
+ ],
+ "句": [
+  "jù",
+  "(counting word for sentences)"
+ ],
+ "面": [
+  "miàn",
+  "(counting word for flat things: walls)"
+ ],
+ "件": [
+  "jiàn",
+  "(counting word for clothes, matters)"
+ ],
+ "累": [
+  "lèi",
+  "tired"
+ ],
+ "盒子": [
+  "hézi",
+  "box"
+ ],
+ "木头": [
+  "mùtou",
+  "wood"
+ ],
+ "虫子": [
+  "chóngzi",
+  "bug; insect"
+ ],
+ "收到": [
+  "shōudào",
+  "to receive"
+ ],
+ "爱": [
+  "ài",
+  "to love"
+ ],
+ "姐姐": [
+  "jiějie",
+  "older sister"
+ ],
+ "爷爷": [
+  "yéye",
+  "grandfather"
+ ],
+ "先": [
+  "xiān",
+  "first"
+ ],
+ "闭": [
+  "bì",
+  "to close"
+ ],
+ "跳": [
+  "tiào",
+  "to jump; to dance"
+ ],
+ "扔": [
+  "rēng",
+  "to throw"
+ ],
+ "哪": [
+  "nǎ",
+  "which"
+ ],
+ "哪儿": [
+  "nǎr",
+  "where"
+ ],
+ "好像": [
+  "hǎoxiàng",
+  "as if; to seem"
+ ],
+ "原来": [
+  "yuánlái",
+  "so (it turns out)"
+ ],
+ "以后": [
+  "yǐhòu",
+  "after; later"
+ ],
+ "记得": [
+  "jìde",
+  "to remember"
+ ],
+ "别人": [
+  "biérén",
+  "other people"
+ ],
+ "地图": [
+  "dìtú",
+  "map"
+ ],
+ "学校": [
+  "xuéxiào",
+  "school"
+ ],
+ "教室": [
+  "jiàoshì",
+  "classroom"
+ ],
+ "发光": [
+  "fāguāng",
+  "to glow"
+ ],
+ "回头": [
+  "huítóu",
+  "to turn one's head"
+ ],
+ "下来": [
+  "xiàlai",
+  "down (towards the speaker)"
+ ],
+ "下去": [
+  "xiàqu",
+  "down (away from the speaker)"
+ ],
+ "卖": [
+  "mài",
+  "to sell"
+ ],
+ "比": [
+  "bǐ",
+  "than; compared with"
+ ],
+ "鱼": [
+  "yú",
+  "fish"
+ ],
+ "熟悉": [
+  "shúxī",
+  "familiar with"
+ ],
+ "危险": [
+  "wēixiǎn",
+  "dangerous"
+ ],
+ "打": [
+  "dǎ",
+  "to hit; (打不开) can't get it open"
  ]
 }

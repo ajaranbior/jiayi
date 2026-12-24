@@ -3,6 +3,7 @@
 *Jiā yī* means "plus one", as in n+1. A reader for short Chinese stories that highlights exactly the words **you** don't know yet.
 
 - New words are highlighted. Words you are still learning, and new words made of characters you know, are marked differently.
+- Names have a solid underline until you mark them as known.
 - Tap a word for pinyin and meaning, or to mark it known or unknown.
 - Stories are sorted by how well they fit your vocabulary.
 - Your word list stays in your browser. It is not part of this repository or the site.
