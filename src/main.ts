@@ -29,6 +29,9 @@ let marks = load<Record<string, boolean>>("marks", {});
 /** Last chapter opened in each story, counted from 0. */
 const places = load<Record<string, number>>("places", {});
 let pinyin = load<Pinyin>("pinyin", "new");
+type Hanzi = "plain" | "song";
+let hanzi = load<Hanzi>("hanzi", "plain");
+document.documentElement.dataset.hanzi = hanzi;
 type Theme = "light" | "dark";
 let theme = load<Theme | null>("theme", null);
 const systemDark = matchMedia("(prefers-color-scheme: dark)");
@@ -201,6 +204,12 @@ function reader(story: Story, at: number) {
   } }, ...([["none", "Off"], ["new", "New words"], ["all", "All words"]] as const).map(([v, label]) => h("option", { value: v }, label)));
   select.value = pinyin;
 
+  const hanziSelect = h("select", { onchange: () => {
+    hanzi = hanziSelect.value as Hanzi;
+    save("hanzi", hanzi);
+    document.documentElement.dataset.hanzi = hanzi;
+  } }, h("option", { value: "plain" }, "Standard"), h("option", { value: "song" }, "Book (Songti)"));
+  hanziSelect.value = hanzi;
   const chapterSelect = h("select", { "aria-label": "Chapter", onchange: () => go(Number(chapterSelect.value)) },
     ...story.chapters.map((c, i) => h("option", { value: i }, `${i + 1}. ${c.title} · ${c.english}`)));
   chapterSelect.value = String(at);
@@ -215,6 +224,7 @@ function reader(story: Story, at: number) {
     ...(many ? [chapterSelect] : []),
     h("div", { class: "tools" },
       h("label", { class: "seg" }, "Pinyin", select),
+      h("label", { class: "seg" }, "Hanzi", hanziSelect),
       h("button", { onclick: () => speechSynthesis.speaking
         ? speechSynthesis.cancel()
         : speak(chapter.paragraphs.map((p) => p.map((s) => textOf(s.tokens)).join("")).join("\n")) }, "Listen / stop")),

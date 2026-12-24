@@ -5,9 +5,10 @@
   --ink: light-dark(#1d2029, #e7e9ef); --soft: light-dark(#5c6270, #a2a9b8); --line: light-dark(#dcdee5, #363b47);
   --accent: light-dark(#2f4f9e, #a9bdf5); --on-accent: light-dark(#fff, #141b30);
   --new: light-dark(#ffe07a, #6b5510); --learning: light-dark(#cfdcfb, #2c3f70); --guess: light-dark(#fff3c9, #3d361c); --guess-line: light-dark(#c39a1c, #b8993f);
-  --zh: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", serif;
+  --zh: "PingFang SC", "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", system-ui, sans-serif;
   font: 16px/1.5 system-ui, sans-serif; color: var(--ink); background: var(--bg);
 }
+:root[data-hanzi="song"] { --zh: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", serif; }
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] { color-scheme: dark; }
 * { box-sizing: border-box; }
