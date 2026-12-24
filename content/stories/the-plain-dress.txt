@@ -2,10 +2,12 @@
 title: 最简单的裙子
 english: The Simplest Dress
 world: My Little Pony · Applejack & Rarity
-summary: Rarity makes a dress for Applejack, who can't tell a lie. She hates it.
+summary: Rarity makes a dress for Applejack, who can't tell a lie. Then a letter comes, and she tells one.
 name: 珍奇|Zhēnqí|Rarity
 name: 苹果嘉儿|Píngguǒ Jiā'ér|Applejack
+name: 小苹花|Xiǎopínghuā|Apple Bloom
 ---
+# 帽子里的花 | The Flower in the Hat
 珍奇 做 了 三 天 ， 终于 做好 了 一 条 裙子 。 裙子 上 有 金 色 的 线 、 一百 朵 小 花 ， 还有 很多 宝石 。 这 是 给 苹果嘉儿 的 。 明天 是 苹果 节 ， 苹果嘉儿 要 上台 说话 。
 > Rarity worked for three days and finally finished a dress. | On the dress were golden threads, a hundred little flowers, and lots of gems. | It was for Applejack. | Tomorrow was the Apple Festival, and Applejack had to go on stage and speak.
 “ 你 觉得 怎么样 ？ ” 珍奇 紧张 地 问 。
@@ -56,3 +58,196 @@ name: 苹果嘉儿|Píngguǒ Jiā'ér|Applejack
 > "Why didn't she dress up?" someone asked.
 珍奇 站 在 下面 ， 微笑 着 说 ： “ 她 打扮 了 。 ”
 > Rarity stood below the stage, smiling, and said, "She did."
+# 大城市的信 | A Letter from the City
+苹果 节 以后 ， 苹果嘉儿 每天 都 戴 着 那 个 旧 帽子 。 有时候 ， 没有 人 的 时候 ， 她 会 脱下 帽子 ， 看 一 看 里面 的 花 。
+> After the Apple Festival, Applejack wore that old hat every day. | Sometimes, when nobody was around, she would take the hat off and look at the flower inside.
+花 很 小 ， 是 用 金 色 的 线 缝 的 。 它 一直 都 在 。
+> The flower was tiny, sewn with golden thread. | It was always there.
+每天 工作 完 ， 她 还是 走 那 条 远 一点儿 的 路 。 可是 现在 ， 珍奇 会 在 门口 等 她 。
+> Every day after work, she still took the longer road. | But now Rarity would be waiting for her at the door.
+“ 你 今天 晚 了 三 分钟 ， ” 珍奇 说 。
+> "You're three minutes late today," said Rarity.
+“ 我 给 你 带 了 苹果 ， ” 苹果嘉儿 说 。
+> "I brought you apples," said Applejack.
+“ 你 昨天 也 带 了 苹果 。 ”
+> "You brought apples yesterday, too."
+“ 昨天 的 是 红 苹果 。 今天 的 是 绿 苹果 。 ”
+> "Yesterday's were red apples. | Today's are green apples."
+珍奇 笑 了 。 她 的 家里 已经 有 一百 多 个 苹果 了 ， 可是 她 没有 告诉 苹果嘉儿 。
+> Rarity laughed. | There were already more than a hundred apples in her house, but she didn't tell Applejack.
+她们 坐 在 门口 ， 一起 吃 苹果 ， 看 着 天 慢慢 变 黑 。 珍奇 说 很多 话 ， 苹果嘉儿 说 很 少 的 话 。 这样 正好 。
+> They sat at the door, eating apples together and watching the sky slowly turn dark. | Rarity said a lot, and Applejack said very little. | It was just right.
+有 一 天 ， 珍奇 没有 在 门口 等 她 。
+> One day, Rarity wasn't waiting for her at the door.
+苹果嘉儿 走 进 屋子 。 珍奇 站 在 桌子 旁边 ， 手 里 拿 着 一 封 信 。 她 的 脸 很 红 ， 眼睛 很 亮 。
+> Applejack went into the room. | Rarity was standing by the table, holding a letter. | Her face was flushed, and her eyes were bright.
+“ 这 封 信 是 从 大 城市 来 的 ！ ” 她 说 。 “ 那里 最 有名 的 店 看见 了 我 的 裙子 。 他们 想 让 我 去 工作 ！ ”
+> "This letter came from the big city!" she said. | "The most famous shop there saw my dresses. | They want me to go and work for them!"
+“ 太 好 了 ！ ” 苹果嘉儿 说 。 她 是 真的 高兴 。 “ 去 几 天 ？ ”
+> "That's great!" said Applejack. | She really was happy. | "For how many days?"
+珍奇 没有 马上 回答 。 她 看 着 信 ， 不 看 苹果嘉儿 。
+> Rarity didn't answer at once. | She looked at the letter, not at Applejack.
+“ 一 年 ， ” 她 小声 说 。
+> "A year," she said quietly.
+一 个 绿 苹果 从 苹果嘉儿 的 手 里 掉 了 下去 。
+> A green apple fell from Applejack's hand.
+# 第一次撒谎 | The First Lie
+“ 我 还 没有 回答 他们 ， ” 珍奇 说 。 “ 我 想 先 问 你 。 你 觉得 我 应该 去 吗 ？ ”
+> "I haven't answered them yet," said Rarity. | "I wanted to ask you first. | Do you think I should go?"
+苹果嘉儿 捡 起 苹果 。 她 看 着 苹果 ， 看 了 很 长 时间 。
+> Applejack picked up the apple. | She looked at the apple for a long time.
+她 从来 不 撒谎 。 所以 她 想 ： 什么 是 真的 ？
+> She never lies. | So she thought: what is true?
+珍奇 做 的 裙子 是 最 漂亮 的 。 这 是 真的 。 她 从 小 就 想 去 大 城市 。 这 也 是 真的 。
+> The dresses Rarity makes are the most beautiful. | That was true. | She had wanted to go to the big city since she was little. | That was true too.
+“ 你 应该 去 ， ” 苹果嘉儿 说 。
+> "You should go," said Applejack.
+珍奇 等 了 一会儿 。 “ 还有 呢 ？ ”
+> Rarity waited a little while. | "And what else?"
+苹果嘉儿 觉得 自己 的 帽子 很 重 。 还有 很多 。 还有 ： 我 不 想 让 你 走 。 还有 ： 如果 你 不 在 ， 这 条 路 就 只 是 一 条 很 远 的 路 。
+> Applejack felt that her hat was very heavy. | There was a lot else. | There was: I don't want you to go. | There was: if you're not here, this road is just a long road.
+可是 ， 如果 她 说 了 ， 珍奇 可能 就 不 去 了 。
+> But if she said it, Rarity might not go.
+“ 没有 了 ， ” 苹果嘉儿 说 。 “ 就 是 这些 。 ”
+> "Nothing else," said Applejack. | "That's all."
+这 是 她 第一 次 撒谎 。
+> It was the first time she had ever lied.
+珍奇 的 眼睛 不 亮 了 。 “ 好 ， ” 她 说 。 “ 谢谢 你 告诉 我 。 我 知道 你 从来 不 撒谎 。 ”
+> The brightness went out of Rarity's eyes. | "All right," she said. | "Thank you for telling me. | I know you never lie."
+三 天 以后 ， 珍奇 坐 上 了 火车 。 她 带 了 十二 个 箱子 。 大家 都 来 了 ， 有人 哭 ， 有人 唱歌 。
+> Three days later, Rarity got on the train. | She took twelve cases. | Everyone came; some cried, and some sang.
+苹果嘉儿 站 在 最 后面 。 她 的 手 里 有 一 个 苹果 。 她 想 把 苹果 给 珍奇 ， 可是 前面 的 人 太 多 了 。
+> Applejack stood right at the back. | She had an apple in her hand. | She wanted to give Rarity the apple, but there were too many people in front.
+珍奇 从 窗户 里 往 外 看 。 她 在 找 一 个 旧 帽子 。
+> Rarity looked out of the window. | She was looking for an old hat.
+火车 开 了 。 她 没有 找到 。
+> The train left. | She hadn't found it.
+那天 晚上 ， 苹果嘉儿 工作 完 ， 走 了 那 条 远 一点儿 的 路 。 珍奇 家 的 灯 没有 亮 。 门 关 着 。
+> That night, after work, Applejack took the longer road. | The light in Rarity's house wasn't on. | The door was closed.
+她 在 门口 坐 了 二十 分钟 ， 吃 了 那个 苹果 。
+> She sat at the door for twenty minutes and ate the apple.
+# 很漂亮，很漂亮 | Beautiful, Beautiful
+大 城市 里 的 楼 很 高 ， 灯 很 多 ， 晚上 也 像 白天 一样 亮 。
+> In the big city the buildings were tall and the lights were many, and the night was as bright as day.
+珍奇 每天 都 很 忙 。 她 做 了 蓝 裙子 、 红 裙子 、 金 色 的 裙子 。 她 在 裙子 上 缝 了 一千 个 宝石 。
+> Rarity was busy every day. | She made blue dresses, red dresses, and golden dresses. | She sewed a thousand gems onto the dresses.
+“ 很 漂亮 ！ ” 店 里 的 人 说 。
+> "Beautiful!" said the people in the shop.
+“ 太 漂亮 了 ！ ” 买 裙子 的 人 说 。
+> "So beautiful!" said the people buying dresses.
+开始 的 时候 ， 珍奇 很 高兴 。 可是 过 了 三 个 月 ， 她 发现 了 一 件 奇怪 的 事情 。
+> At first, Rarity was very happy. | But after three months, she noticed a strange thing.
+有 一 天 ， 她 做 了 一 条 很 难看 的 裙子 。 裙子 上 的 花 太 大 ， 颜色 也 不 对 。 她 自己 都 不 想 看 。
+> One day, she made a very ugly dress. | The flowers on it were too big, and the colours were wrong too. | Even she didn't want to look at it.
+“ 很 漂亮 ！ ” 店 里 的 人 说 。
+> "Beautiful!" said the people in the shop.
+“ 真的 吗 ？ ” 珍奇 问 。 “ 你们 看看 。 穿 着 它 能 走路 吗 ？ 能 坐 下 吗 ？ ”
+> "Really?" asked Rarity. | "Look at it. | Can you walk in it? | Can you sit down?"
+他们 互相 看 了 看 。 “ 很 漂亮 ， ” 他们 又 说 了 一 次 。
+> They looked at each other. | "Beautiful," they said once more.
+那天 晚上 ， 珍奇 坐 在 窗户 旁边 。 她 想 起 了 一 个 人 。 那 个 人 看 着 她 最 好 的 裙子 ， 想 了 很 长 时间 ， 然后 说 ： “ 很 … … 亮 。 ”
+> That night, Rarity sat by the window. | She thought of someone. | That someone had looked at her best dress, thought for a long time, and then said, "It's very... shiny."
+珍奇 笑 了 。 笑 着 笑 着 ， 她 哭 了 。
+> Rarity laughed. | And as she laughed, she began to cry.
+每个 星期 ， 她 都 会 收到 一 个 箱子 。 箱子 里 都 是 苹果 。 苹果 上面 有 一 张 纸 ， 纸 上 只 有 几 个 字 。
+> Every week she received a box. | The box was full of apples. | On top of the apples was a piece of paper with only a few words on it.
+第一 个 星期 ： “ 苹果 很 好 。 ”
+> The first week: "The apples are good."
+第二 个 星期 ： “ 下雨 了 。 苹果 还是 很 好 。 ”
+> The second week: "It rained. | The apples are still good."
+第三 个 星期 ： “ 你 家 的 门 坏 了 。 我 修好 了 。 ”
+> The third week: "Your door broke. | I fixed it."
+珍奇 看 着 那 张 纸 。 她 的 家 在 那 条 远 一点儿 的 路 上 。 苹果嘉儿 怎么 知道 门 坏 了 ？
+> Rarity looked at the paper. | Her house was on the longer road. | How did Applejack know that the door was broken?
+“ 她 还 在 走 那 条 路 ， ” 珍奇 小声 说 。 “ 我 不 在 家 ， 她 还 在 走 那 条 路 。 ”
+> "She's still taking that road," said Rarity softly. | "I'm not home, and she's still taking that road."
+她 站 起来 ， 拿 出 一 块 很 普通 的 布 。 没有 宝石 ， 没有 金 色 。 她 开始 做 一 条 新 裙子 。
+> She stood up and took out a piece of very ordinary cloth. | No gems, no gold. | She began to make a new dress.
+# 帽子坏了 | The Broken Hat
+那 年 冬天 ， 风 很 大 。 有 一 天 ， 大风 把 苹果嘉儿 的 帽子 吹 到 了 树 上 。
+> The wind was strong that winter. | One day, a gust blew Applejack's hat into a tree.
+她 拿 到 帽子 的 时候 ， 帽子 已经 坏 了 。 里面 的 花 也 不 见 了 。 只 有 一 条 金 色 的 线 还 在 。
+> By the time she got the hat, it was already torn. | The flower inside was gone, too. | Only one golden thread was left.
+苹果嘉儿 在 雪 里 找 了 很 长 时间 。 天 黑 了 ， 她 还 在 找 。
+> Applejack searched in the snow for a long time. | It got dark, and she was still searching.
+“ 姐姐 ！ ” 妹妹 小苹花 跑 过来 。 “ 你 在 找 什么 ？ ”
+> "Sister!" Her little sister Apple Bloom came running. | "What are you looking for?"
+“ 没 什么 ， ” 苹果嘉儿 说 。
+> "Nothing," said Applejack.
+小苹花 看 着 她 。 “ 你 撒谎 了 ， ” 她 说 。 她 的 眼睛 变 得 很 大 。 “ 姐姐 ， 你 从来 不 撒谎 ！ ”
+> Apple Bloom looked at her. | "You lied," she said. | Her eyes went wide. | "Sister, you never lie!"
+苹果嘉儿 坐 在 了 雪 里 。
+> Applejack sat down in the snow.
+那天 晚上 ， 她 想 自己 把 花 缝 好 。 她 缝 了 三 个 小时 。 她 缝 的 花 不 像 花 ， 像 一 只 生病 的 虫子 。
+> That night, she tried to sew the flower back herself. | She sewed for three hours. | The flower she sewed didn't look like a flower; it looked like a sick bug.
+奶奶 走 过来 ， 坐 在 她 身边 。
+> Granny came over and sat down beside her.
+“ 这 只 虫子 很 漂亮 ， ” 奶奶 说 。
+> "That's a beautiful bug," said Granny.
+“ 奶奶 ， 这 是 花 。 ”
+> "Granny, it's a flower."
+“ 哦 。 ” 奶奶 看 了 看 帽子 ， 又 看 了 看 苹果嘉儿 的 脸 。 “ 你 对 她 说 了 什么 ？ ”
+> "Oh." Granny looked at the hat, and then at Applejack's face. | "What did you say to her?"
+“ 我 说 她 应该 去 。 这 是 真的 。 ”
+> "I said she should go. | That's true."
+“ 那 你 没有 说 什么 ？ ”
+> "Then what didn't you say?"
+苹果嘉儿 很 长 时间 没有 回答 。 “ 我 没有 说 我 会 想 她 ， ” 她 最后 说 。 “ 她 问 我 ‘ 还有 呢 ’ ， 我 说 没有 了 。 ”
+> Applejack didn't answer for a long time. | "I didn't say I would miss her," she said at last. | "She asked me, 'And what else?', and I said nothing."
+“ 只 说 一半 的 真话 ， ” 奶奶 说 ， “ 有时候 比 撒谎 更 坏 。 ”
+> "Telling only half the truth," said Granny, "is sometimes worse than lying."
+“ 可是 她 在 大 城市 很 快乐 。 我 不 想 让 她 难过 。 ”
+> "But she's happy in the big city. | I don't want to make her sad."
+“ 你 怎么 知道 她 很 快乐 ？ 你 问 过 她 吗 ？ ”
+> "How do you know she's happy? | Have you asked her?"
+苹果嘉儿 看 着 手 里 的 旧 帽子 。 她 站 起来 ， 把 帽子 戴 上 了 。 帽子 是 坏 的 ， 里面 有 一 只 金 色 的 虫子 。
+> Applejack looked at the old hat in her hands. | She stood up and put the hat on. | The hat was torn, and there was a golden bug inside it.
+“ 去 大 城市 的 火车 几 点 开 ？ ” 她 问 。
+> "What time does the train to the big city leave?" she asked.
+“ 二十 分钟 以后 ， ” 奶奶 说 。 “ 快 跑 。 ”
+> "In twenty minutes," said Granny. | "Run."
+# 还有呢 | And What Else?
+苹果嘉儿 从来 没有 来 过 大 城市 。 她 的 鞋 上 都 是 泥 ， 她 的 帽子 是 坏 的 。 大家 都 看 着 她 。
+> Applejack had never been to the big city. | Her shoes were covered in mud, and her hat was torn. | Everyone stared at her.
+店 里 今天 有 一 个 很 大 的 演出 。 所有 有名 的 人 都 来 看 珍奇 的 新 裙子 。 一 条 ， 两 条 ， 三 条 。 每 一 条 都 有 很多 宝石 。
+> There was a big show at the shop today. | All the famous people had come to see Rarity's new dresses. | One, two, three. | Every one of them had lots of gems.
+“ 很 漂亮 ！ ” 大家 说 。
+> "Beautiful!" said everyone.
+门 开 了 。 苹果嘉儿 站 在 门口 ， 身上 都 是 雪 。
+> The door opened. | Applejack stood in the doorway, covered in snow.
+珍奇 看见 了 那 个 旧 帽子 。
+> Rarity saw that old hat.
+“ 我 撒谎 了 ！ ” 苹果嘉儿 大声 说 。
+> "I lied!" said Applejack loudly.
+店 里 突然 很 安静 。
+> Suddenly the shop was very quiet.
+“ 你 问 我 ： ‘ 还有 呢 ？ ’ 我 说 没有 了 。 我 撒谎 了 。 还有 很多 。 ” 她 的 脸 很 红 ， 可是 她 没有 停 。 “ 我 想 你 。 我 每天 都 走 那 条 路 。 你 不 在 ， 可是 我 还是 走 。 我 不 知道 你 应该 去 哪里 ， 可是 我 知道 我 喜欢 你 在 哪里 。 你 在 我 身边 的 时候 ， 我 最 高兴 。 这 是 真的 。 就 是 这些 。 ”
+> "You asked me, 'And what else?' I said nothing. | I lied. | There was a lot else." Her face was very red, but she didn't stop. | "I miss you. | I take that road every day. | You're not there, but I still take it. | I don't know where you should be, but I know where I like you to be. | When you're beside me, I'm happiest. | That's the truth. | That's all."
+她 想 了 想 。 “ 你 的 裙子 太 亮 了 。 这 也 是 真的 。 ”
+> She thought about it. | "Your dresses are too shiny. | That's true too."
+有人 笑 了 。 珍奇 没有 笑 。 她 哭 了 ， 可是 她 的 眼睛 很 亮 。
+> Somebody laughed. | Rarity didn't laugh. | She was crying, but her eyes were bright.
+“ 你 晚 了 六 个 月 ， ” 她 说 。
+> "You're six months late," she said.
+“ 我 带 了 苹果 ， ” 苹果嘉儿 小声 说 。
+> "I brought apples," said Applejack quietly.
+珍奇 拉 着 她 的 手 ， 走 到 店 的 后面 。 那里 有 一 条 裙子 。 它 很 简单 。 没有 宝石 ， 也 没有 花 。 它 的 颜色 像 秋天 的 树 。
+> Rarity took her hand and led her to the back of the shop. | There was a dress there. | It was very simple. | No gems, and no flowers. | Its colour was like the trees in autumn.
+“ 穿 着 它 可以 走路 ， ” 珍奇 说 。 “ 可以 坐 下 ， 可以 跑 。 它 有 两 个 很 大 的 口袋 ， 可以 放 苹果 。 我 做 了 三 个 月 。 这 是 我 做 过 的 最 简单 的 裙子 ， 也 是 最 难 的 。 ”
+> "You can walk in it," said Rarity. | "You can sit down, and you can run. | It has two big pockets for apples. | It took me three months. | It's the simplest dress I've ever made, and the hardest."
+苹果嘉儿 穿 上 了 裙子 。 她 走 了 三 步 。 她 坐 下 ， 又 站 起来 。 她 在 口袋 里 放 了 一 个 苹果 。
+> Applejack put on the dress. | She took three steps. | She sat down, and stood up again. | She put an apple in the pocket.
+“ 怎么样 ？ ” 珍奇 紧张 地 问 。
+> "What do you think?" Rarity asked nervously.
+苹果嘉儿 想 了 很 长 时间 。 她 从来 不 撒谎 。 好 吧 ， 她 只 撒谎 过 一 次 。
+> Applejack thought for a long time. | She never lies. | All right, she had lied just once.
+“ 它 像 我 ， ” 她 说 。 然后 她 发现 ， 裙子 里面 有 一 朵 很 小 的 金 色 的 花 。 “ 也 像 你 。 ”
+> "It's like me," she said. | Then she noticed a tiny golden flower inside the dress. | "And like you."
+春天 ， 珍奇 回家 了 。 她 在 家里 做 裙子 ， 火车 把 裙子 带 到 大 城市 。 她 修好 了 那 个 旧 帽子 ， 可是 她 没有 拿 走 那 只 金 色 的 虫子 。 她 说 它 很 漂亮 。 这 可能 不 是 真的 。
+> In spring, Rarity came home. | She makes her dresses at home, and the train takes them to the big city. | She mended the old hat, but she didn't take out the golden bug. | She said it was beautiful. | That may not have been true.
+每天 晚上 ， 她们 一起 走 那 条 路 。
+> Every evening, they walk that road together.
+“ 这 条 路 远 二十 分钟 ， ” 珍奇 说 。
+> "This road is twenty minutes longer," said Rarity.
+“ 对 ， ” 苹果嘉儿 说 。 “ 我们 走 慢 一点儿 吧 。 ”
+> "Yes," said Applejack. | "Let's walk a little slower."
